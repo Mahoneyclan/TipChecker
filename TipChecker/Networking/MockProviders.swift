@@ -2,7 +2,7 @@
 // TipChecker · Networking
 //
 // Fixed sample data and mock providers used when no real credentials
-// are set, and in SwiftUI previews. Every person and horse is made up.
+// are set, and in SwiftUI previews. Every person, horse and race name is made up.
 
 import Foundation
 
@@ -41,7 +41,7 @@ enum MockProviders {
             meetingId: "mock-meeting-1",
             track: "Randwick",
             raceNumber: 7,
-            name: "The Everest",
+            name: "Sample Sprint",
             raceType: .weightForAge,
             grade: .group1,
             distanceMetres: 1200,

@@ -15,6 +15,7 @@ struct DayChipBar: View {
     @State private var showingCalendar = false
 
     private static let label = AUCalendar.dayFormatter("EEE d")
+    private static let fullLabel = AUCalendar.dayFormatter("EEE d MMMM")
 
     private var days: [Date] {
         let today = AUCalendar.sydneyNoon(for: .now)
@@ -26,33 +27,41 @@ struct DayChipBar: View {
     }
 
     var body: some View {
-        HStack(spacing: 8) {
-            ForEach(days, id: \.self) { day in
-                let selected = AUCalendar.isSameDay(day, selectedDate)
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(spacing: 8) {
+                ForEach(days, id: \.self) { day in
+                    let selected = AUCalendar.isSameDay(day, selectedDate)
+                    Button {
+                        selectedDate = day
+                    } label: {
+                        Text(AUCalendar.isSameDay(day, .now) ? "Today" : Self.label.string(from: day))
+                            .font(.subheadline.weight(selected ? .semibold : .regular))
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.8)
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                            .foregroundStyle(selected ? Color.white : Color.primary)
+                            .background(selected ? Color.accentColor : Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 12))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityAddTraits(selected ? .isSelected : [])
+                }
                 Button {
-                    selectedDate = day
+                    showingCalendar = true
                 } label: {
-                    Text(AUCalendar.isSameDay(day, .now) ? "Today" : Self.label.string(from: day))
-                        .font(.subheadline.weight(selected ? .semibold : .regular))
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.8)
-                        .frame(maxWidth: .infinity, minHeight: 44)
-                        .foregroundStyle(selected ? Color.white : Color.primary)
-                        .background(selected ? Color.accentColor : Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 12))
+                    Image(systemName: "calendar")
+                        .frame(width: 44, height: 44)
+                        .foregroundStyle(isOtherDay ? Color.white : Color.primary)
+                        .background(isOtherDay ? Color.accentColor : Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 12))
                 }
                 .buttonStyle(.plain)
-                .accessibilityAddTraits(selected ? .isSelected : [])
+                .accessibilityLabel(isOtherDay ? "Pick a date, \(Self.label.string(from: selectedDate)) selected" : "Pick a date")
             }
-            Button {
-                showingCalendar = true
-            } label: {
-                Image(systemName: "calendar")
-                    .frame(width: 44, height: 44)
-                    .foregroundStyle(isOtherDay ? Color.white : Color.primary)
-                    .background(isOtherDay ? Color.accentColor : Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 12))
+            // A day from the calendar has no button of its own to show it's chosen.
+            if isOtherDay {
+                Text(Self.fullLabel.string(from: selectedDate))
+                    .font(.headline)
+                    .accessibilityAddTraits(.isHeader)
             }
-            .buttonStyle(.plain)
-            .accessibilityLabel(isOtherDay ? "Pick a date, \(Self.label.string(from: selectedDate)) selected" : "Pick a date")
         }
         .sheet(isPresented: $showingCalendar) {
             NavigationStack {
@@ -208,6 +217,8 @@ struct RaceChip: View {
 /// Which chosen tracks aren't racing and which other courses are, with a
 /// button to show every course.
 struct TracksSummaryCard: View {
+    /// Whether the day shown is today, for the wording.
+    let isToday: Bool
     let notRacing: [String]
     let alsoRacing: [String]
     let showAll: () -> Void
@@ -215,7 +226,7 @@ struct TracksSummaryCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             if !notRacing.isEmpty {
-                (Text("Not racing today: ").bold() + Text(notRacing.joined(separator: ", ")))
+                (Text(isToday ? "Not racing today: " : "Not racing that day: ").bold() + Text(notRacing.joined(separator: ", ")))
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
             }

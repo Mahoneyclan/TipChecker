@@ -34,7 +34,7 @@ struct SetupView: View {
                 } header: {
                     Text("PuntersEdge key")
                 } footer: {
-                    Text("Races, odds, form and results come from PuntersEdge. A free key is enough. It's kept only on this iPhone.")
+                    Text("Races, odds, form and results come from PuntersEdge. A free key is enough. It's kept only on this device.")
                 }
 
                 Section {

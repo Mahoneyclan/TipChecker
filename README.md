@@ -66,7 +66,7 @@ dividends of any kind.
 ## What it does
 
 - **Races** (redesigned 2026-11-08) — day buttons (yesterday, today, the
-  next two days, and a calendar for others); a "Next to start" strip with
+  next two days, and a calendar for others, with the chosen date shown); a "Next to start" strip with
   a countdown and whether the race is tipped; a card per course with a
   button per race (start time, or the winner once run; green with a star
   when tipped); and a line naming your tracks not racing and other courses

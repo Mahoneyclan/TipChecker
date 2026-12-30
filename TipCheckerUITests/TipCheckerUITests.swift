@@ -122,10 +122,15 @@ final class TipCheckerUITests: XCTestCase {
         label.locale = Locale(identifier: "en_US_POSIX")
         label.dateFormat = "EEE d"
         let chosen = app.buttons["Pick a date, \(label.string(from: lastDay)) selected"]
-        let stuck = chosen.waitForExistence(timeout: 5)
+        XCTAssertTrue(chosen.waitForExistence(timeout: 5))
+
+        // The screen says which day it's showing, and doesn't call it today.
+        label.dateFormat = "EEE d MMMM"
+        XCTAssertTrue(app.staticTexts[label.string(from: lastDay)].exists)
+        XCTAssertTrue(element(in: app, labelContaining: "Not racing that day").waitForExistence(timeout: 5))
+        XCTAssertFalse(element(in: app, labelContaining: "Not racing today").exists)
         let shot = XCTAttachment(screenshot: app.screenshot())
         shot.lifetime = .keepAlways
         add(shot)
-        XCTAssertTrue(stuck)
     }
 }

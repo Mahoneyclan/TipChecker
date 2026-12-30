@@ -125,7 +125,7 @@ struct SettingsView: View {
                     .foregroundStyle(.secondary)
             }
         } footer: {
-            Text("Removes everything this app stores on this iPhone. It can't be undone.")
+            Text("Removes everything this app stores on this device. It can't be undone.")
         }
     }
 }

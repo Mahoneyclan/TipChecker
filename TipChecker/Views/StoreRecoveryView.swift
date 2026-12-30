@@ -38,7 +38,7 @@ struct StoreRecoveryView: View {
                 Button("Start Fresh", role: .destructive) { loader.startFresh() }
                 Button("Cancel", role: .cancel) {}
             } message: {
-                Text("Your current tips and history will be moved to a backup folder on this iPhone and the app will start empty.")
+                Text("Your current tips and history will be moved to a backup folder on this device and the app will start empty.")
             }
         }
     }

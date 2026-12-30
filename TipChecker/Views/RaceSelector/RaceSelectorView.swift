@@ -131,7 +131,7 @@ struct RaceSelectorView: View {
 
                 let summary = trackSummary
                 if !summary.notRacing.isEmpty || !summary.alsoRacing.isEmpty {
-                    TracksSummaryCard(notRacing: summary.notRacing, alsoRacing: summary.alsoRacing) {
+                    TracksSummaryCard(isToday: isToday, notRacing: summary.notRacing, alsoRacing: summary.alsoRacing) {
                         AppPreferences.showAllTracks = true
                         showAllTracks = true
                     }

@@ -53,7 +53,7 @@ struct AccountsSettingsView: View {
                     .foregroundStyle(.red)
             }
         } footer: {
-            Text("Leave the key empty to keep the saved one. It's kept only on this iPhone. Saving takes you to the Races tab.")
+            Text("Leave the key empty to keep the saved one. It's kept only on this device. Saving takes you to the Races tab.")
         }
     }
 }
