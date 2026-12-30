@@ -1,0 +1,60 @@
+{
+  "identifier": "5B7A2C41",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "1.99",
+      "familyShareable": false,
+      "internalID": "6740000111",
+      "localizations": [
+        {
+          "description": "A small thank-you to the developer. Unlocks nothing.",
+          "displayName": "Small coffee",
+          "locale": "en_AU"
+        }
+      ],
+      "productID": "com.mahoney.tipchecker.tip.small",
+      "referenceName": "Small coffee",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "6740000112",
+      "localizations": [
+        {
+          "description": "A large thank-you to the developer. Unlocks nothing.",
+          "displayName": "Large coffee",
+          "locale": "en_AU"
+        }
+      ],
+      "productID": "com.mahoney.tipchecker.tip.medium",
+      "referenceName": "Large coffee",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "9.99",
+      "familyShareable": false,
+      "internalID": "6740000113",
+      "localizations": [
+        {
+          "description": "A generous thank-you to the developer. Unlocks nothing.",
+          "displayName": "Coffee and cake",
+          "locale": "en_AU"
+        }
+      ],
+      "productID": "com.mahoney.tipchecker.tip.large",
+      "referenceName": "Coffee and cake",
+      "type": "Consumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

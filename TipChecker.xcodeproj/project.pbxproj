@@ -1,0 +1,1304 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		002B7AF4FE0827D751879F6F /* VenueName.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA29640BE45471E8293529BF /* VenueName.swift */; };
+		013692B0A2F586529BEC7CF8 /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8571E4DA28B40E6A011CF9D2 /* SetupView.swift */; };
+		05F44ACC2B34833754CDCD91 /* RunnerCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78822AAF72749A665492350 /* RunnerCard.swift */; };
+		06D606D25A0D99FE4B360DBB /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBE1B28105BC0CB21DC909F4 /* AppPreferences.swift */; };
+		08E9AB98275062E9AF6593DA /* RunnerSortOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8438D0C2984849AED6F6C07A /* RunnerSortOrder.swift */; };
+		0BDAD8AA0BA0CFAD2DDD689F /* PlaceResultTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7511F7C73EF408A3B42C4585 /* PlaceResultTests.swift */; };
+		0F3D044FCA76A3577463DD22 /* TipCheckerSchemaV4.swift in Sources */ = {isa = PBXBuildFile; fileRef = B408CC289BECD23598878C49 /* TipCheckerSchemaV4.swift */; };
+		0F81D719E42146612C608E84 /* AUCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A996B461B4CB864CFADB8109 /* AUCalendar.swift */; };
+		108C9BBE035313CF71373DB8 /* puntersedge-best-odds.json in Resources */ = {isa = PBXBuildFile; fileRef = 3510D1670FB7647C59388D3C /* puntersedge-best-odds.json */; };
+		12AA60EAD2E2AAB31EFCA883 /* puntersedge-form.json in Resources */ = {isa = PBXBuildFile; fileRef = F91FFCEFBA42562CFEFFC2A3 /* puntersedge-form.json */; };
+		138B2933411E48C389162213 /* CoffeeStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E49C14E083059EAFEDDF28A4 /* CoffeeStoreTests.swift */; };
+		15B28742D7B499981E036D00 /* FormScoreEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BE4E4E1C1124C956675F19C /* FormScoreEngine.swift */; };
+		175F01F2B2DEE5ADC3427403 /* PuntersEdgeClient+Form.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4887AC8521BA65A9E5E3A7F2 /* PuntersEdgeClient+Form.swift */; };
+		17D12E390D4C6D1CD9F3A919 /* TipRecordSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61EAD09CF3DC267C9B3C84E8 /* TipRecordSyncTests.swift */; };
+		17D29D0EABDE5FBA1CE424AA /* TipFormStubRace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C8BA98A7BD50525A408196F /* TipFormStubRace.swift */; };
+		18FA8FAB69C9B2008A3528EB /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D75032E263A85FB57832075 /* PersistenceController.swift */; };
+		1A6FF06278FDA0ADB7067EB8 /* SettingsModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0A877B7FF1B0CE731CB997 /* SettingsModelTests.swift */; };
+		24804493B1E80EA20D85EE0C /* AppEnvironmentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D123B2BE98CFBEEA5E92E870 /* AppEnvironmentTests.swift */; };
+		27AADC4B73B455F6E29B8D54 /* StoreRecoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE021B601010E8F6DB8C61D5 /* StoreRecoveryTests.swift */; };
+		2FC39B89F01A2EAC35C90BCA /* RaceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65CE645D20C9FAF28F289DBF /* RaceDetailView.swift */; };
+		2FE6AAEF9ED7359F59389E82 /* HistoricalRaceResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26F5524DF58CC5FE896E858D /* HistoricalRaceResult.swift */; };
+		3053474D46B90F454B0797AE /* RaceClassifierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 622C28422A5CABCB4C510E30 /* RaceClassifierTests.swift */; };
+		31D20D4740E40D27B9BC08A8 /* PuntersEdgeMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E5BC2BC95E2573BA7D01DCF /* PuntersEdgeMapper.swift */; };
+		321B86235B1591C55E136E88 /* SettingsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1CE04307FCEC45842C98B3E /* SettingsModel.swift */; };
+		360A5C1C3E802FB6DE5E1AEA /* TipFormDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C81D5B0B963B3A7253C3717 /* TipFormDetailView.swift */; };
+		3699EDDF649209A875F329DF /* TipMeasurementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3702AA4B0A9E3EE993059F7 /* TipMeasurementTests.swift */; };
+		37732ADF201C4085F5193517 /* RaceDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01D7F702ED7571536940C0A4 /* RaceDetailViewModel.swift */; };
+		37B729CE5638FFDF4D86F88E /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A2A94EA0FAD08EBA2848E2A /* KeychainStore.swift */; };
+		3B5804E9302A7B7BA2ECB803 /* ScratchedTipTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDFD33881D18D6C688702B7 /* ScratchedTipTests.swift */; };
+		3C285DBC1E8E8EF7A017208A /* puntersedge-best-odds-day.json in Resources */ = {isa = PBXBuildFile; fileRef = F640DE3BC3346803CFD5BE6A /* puntersedge-best-odds-day.json */; };
+		3F32888D80305649DE297EF7 /* NetworkSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B9CABFFE2953B1AD2D65399 /* NetworkSession.swift */; };
+		3FBA57E07EA55B1F9F9E3AE8 /* FormScoringTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FC3F2932085FD094823276 /* FormScoringTests.swift */; };
+		436F946C8992882C579D7BAA /* HistoricalImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A2A31FCC75626C7F6322AF4 /* HistoricalImportService.swift */; };
+		43C67407E8A3229E3618F6BF /* FlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DA884E76010AFD124069CD1 /* FlowLayout.swift */; };
+		457BCFD79E503E1D6F7B822D /* TippedRaceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6144305C5C29C6F58FB8616E /* TippedRaceTests.swift */; };
+		461FFBBF9CDD6F87EF38E0DC /* RaceSelectorComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBD848630ED77A87AD326C83 /* RaceSelectorComponents.swift */; };
+		47E50126F3F2EA41A797E60C /* PuntersEdgeClient+Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C5C1B2AE5CBA1A051A86CD0 /* PuntersEdgeClient+Card.swift */; };
+		48DE732E22C76339015B6A53 /* SettleResultInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCC7663D96D980ACFD3209CF /* SettleResultInput.swift */; };
+		4CAAD3221BDB3D00E67CA354 /* KeyGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF820099829DD76E37427BC7 /* KeyGuide.swift */; };
+		4F627361BDD7291E15E441FF /* TipRecord+Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00F70290C855FAEDDC52A65 /* TipRecord+Result.swift */; };
+		5187B4AB0C58AC73B58071BF /* RunnerSortOrderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11C32B667317AC38779B0041 /* RunnerSortOrderTests.swift */; };
+		528C5E29494F62A468B983FF /* APIKeyField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F1B97D92B6567B7728D19A7 /* APIKeyField.swift */; };
+		55202F4D618DC7E76F625599 /* KeychainStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFDBB03F6E838870DD9F964F /* KeychainStoreTests.swift */; };
+		56D7A6D95EA67B5233C2F424 /* AppActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B9F56C2B57D0AC756FCE7C2 /* AppActions.swift */; };
+		5CE89CE2F7EB38343FE24314 /* PredictionVsResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93C3AF267419FFF44E5AC0D8 /* PredictionVsResultView.swift */; };
+		64B039030F0289BC84A7E277 /* RunnerBadgesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D1C54A3D11C99450498C462 /* RunnerBadgesTests.swift */; };
+		65DE3843200E46CDC1472197 /* puntersedge-events.json in Resources */ = {isa = PBXBuildFile; fileRef = A55A60F5FA4896DCA2B631E6 /* puntersedge-events.json */; };
+		67133D7D18A20EF0A377BB07 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BFAB7FFA0B258B106C25E96 /* NetworkError.swift */; };
+		692BF376856ECA0B1D2BF5FA /* StoreRecoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8A233349AE6EBC87802862 /* StoreRecoveryView.swift */; };
+		6DDD193BE3AE7495FF09163B /* DataEraser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F7F9CC58F12E117DE588A5C /* DataEraser.swift */; };
+		707D98F4F974B38BB6ACEA3A /* CoffeeSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 573C34513CFE624257927EB2 /* CoffeeSection.swift */; };
+		73A789BA99CF3D3F3C080C9E /* MockProviders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C0FAD29FD7FE8B093C6E980 /* MockProviders.swift */; };
+		74FB71CBB579AD68254D39F4 /* RacingCountry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A4F4C7F98649B0666E32B28 /* RacingCountry.swift */; };
+		795A82F9E6B31EB20CEDDFB9 /* BaseRateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F481D488BE25A7BA03CC2746 /* BaseRateStore.swift */; };
+		7960644135F11C466A6E1660 /* AccountsSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 787653C6D9507A4B981925B1 /* AccountsSettingsView.swift */; };
+		797CAFDB682D98BC485411F1 /* StoreLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D305624618F1D3C3C7FEE4A /* StoreLoader.swift */; };
+		79CAEAFBC123C6AC299C3AC7 /* PuntersEdgeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2D9376B7330E524C1F23A72 /* PuntersEdgeClient.swift */; };
+		79F2EDC1B94B223BEE63449C /* RaceSelectorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25FCBA934C26962860308908 /* RaceSelectorViewModel.swift */; };
+		7A1C138A214AA816F7791FC8 /* PuntersEdgeDailyLimitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87DED72C529275E9050D63B1 /* PuntersEdgeDailyLimitTests.swift */; };
+		7C7A888963916243C125AA59 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6064CB6BE46C1CFE32F6C74 /* RootView.swift */; };
+		7DF6882AFCD961043110F6C9 /* ScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352191B41B427F783724364 /* ScreenshotTests.swift */; };
+		80E87A2BCD2376A883D9B969 /* NetworkSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3F4775C748FA163970AC920 /* NetworkSessionTests.swift */; };
+		8435DB93661398344CF2F2EE /* RaceSelectorViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1860D56CE239B12782F30919 /* RaceSelectorViewModelTests.swift */; };
+		87834C592C0D1D5796F6E975 /* TippedRaceRefresher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22459E69343A6D744C0A99A3 /* TippedRaceRefresher.swift */; };
+		8AD6F10B638E2AB9E17CC1E5 /* RaceType.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC7A98F052DA7B3A13A671C /* RaceType.swift */; };
+		8B3174205FE1DE4DDA95C233 /* puntersedge-acceptances.json in Resources */ = {isa = PBXBuildFile; fileRef = DC1B626673591AD52BCEFF52 /* puntersedge-acceptances.json */; };
+		8B686C0581399B2587F28E7D /* ErrorDetailsDisclosure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4653572C55CB788C1623B502 /* ErrorDetailsDisclosure.swift */; };
+		8D49F1103A98E63EEFE0988F /* RaceDetailViewModel+Summary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68016C25A31CFC44E1BA3866 /* RaceDetailViewModel+Summary.swift */; };
+		8E416DBFCA378EEFCEFAC4B7 /* TipFormListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F927AC85310864273C4F4BFB /* TipFormListViewModel.swift */; };
+		9337E1F9DECB6EBA7A827D39 /* TipCheckerSchemaV3.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDA913C9573AB221EA70710B /* TipCheckerSchemaV3.swift */; };
+		9430D08F7A5A5A9BBBD792B9 /* DataEraserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4515208096A36568FEA91AD /* DataEraserTests.swift */; };
+		95C02BAE321C000658CB016E /* RaceDetailViewModel+History.swift in Sources */ = {isa = PBXBuildFile; fileRef = F43DA16D2B03697FF2EEA885 /* RaceDetailViewModel+History.swift */; };
+		9A3ACAA9012EC3E85A6E8856 /* FailureAndDataEdgeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56DEE7B80F99B85E830FAD4E /* FailureAndDataEdgeTests.swift */; };
+		9EEF4FAEE8F6725B7A306699 /* SettlementAndImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB7A297123722A7FE6726D9C /* SettlementAndImportTests.swift */; };
+		A168843F947A01BF6B4B6574 /* BaseRateStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C594D654933DB70E72E940DB /* BaseRateStoreTests.swift */; };
+		A34FD3BB17456D061FCF6445 /* ScoreboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6E44CE9431DEAFF3E565E17 /* ScoreboardView.swift */; };
+		A3A3A5870C4C3792A0B034CD /* SettleResultInputTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54394494FA12877D0AD29D03 /* SettleResultInputTests.swift */; };
+		A557A89748A994486D50111E /* StubURLProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CB0270BD8F4CF0A9BA3584A /* StubURLProtocol.swift */; };
+		A5E5F110654524BC67E3D9ED /* TipFormListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A4621DF64EA51E474F39E4C /* TipFormListViewModelTests.swift */; };
+		A5E937AF69642FE906512677 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 4BE8022F11257E684C138E81 /* PrivacyInfo.xcprivacy */; };
+		A663F3787F1C47842971B462 /* RaceDetailViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE3BD70A4FCAAC05588A2A95 /* RaceDetailViewModelTests.swift */; };
+		A76E66285A26E537E777DC72 /* PuntersEdgeClient+Odds.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCC1921F532DF3871879ED3A /* PuntersEdgeClient+Odds.swift */; };
+		A7DFF9BD9463F94E52BDA2C0 /* FormComparisonExplainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB3DE4FFA30D249A755C4317 /* FormComparisonExplainer.swift */; };
+		A866A93C537E9C6D0718D2B0 /* TipCheckerSchemaV1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D2833EFC5B8F70B0E08703 /* TipCheckerSchemaV1.swift */; };
+		A96FB7EBF94D0954295F40E6 /* TestData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5213926215CA4E9D6287EA57 /* TestData.swift */; };
+		A9B91A90711C5C8AD8B54C1E /* AdvancedSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BB3EA2E4B1BB79445F5B027 /* AdvancedSettingsView.swift */; };
+		B0B265348B277DB6A617FD00 /* RaceDetailScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A1F9DF3C30CDDC0203CD5AA /* RaceDetailScreen.swift */; };
+		B2273DEBA56201FDC3CAEDF0 /* PuntersEdgeCardWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EB9D87D5AD8080BEFE9D7A6 /* PuntersEdgeCardWire.swift */; };
+		B22DD9EAD29BDBCB745F464A /* TipCheckerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88029A4410C08B915FA4BCE1 /* TipCheckerApp.swift */; };
+		B2F1ACDC86F16D426D5123BF /* PuntersEdgeCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE9653E219093E06257E7EC5 /* PuntersEdgeCardTests.swift */; };
+		B5DA2D050972C696708AAD1A /* RaceListFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDC2B41838510DF4DB0D5557 /* RaceListFilter.swift */; };
+		B94BF0A1F3DA66F13B33CF0D /* TipChecker.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 6F3A80CC36FA6ABD4911DEC0 /* TipChecker.storekit */; };
+		BAE9C30376A19231AEA4208E /* CountriesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CA5EADA72F777B92908FEAB /* CountriesTests.swift */; };
+		BB6FFF5A7E076167AAF13405 /* APICredentials.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F255B45D596D2259D69F112 /* APICredentials.swift */; };
+		BF60736A4DD76FDFF7ADC545 /* MarketScoreEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13663EFA75B6B8A45EF17ED2 /* MarketScoreEngineTests.swift */; };
+		C0FF0A0C2EB8E12653B84DD0 /* TipRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 944D84119B5B41122DE99E4C /* TipRecord.swift */; };
+		C426E6D9139F864A59E61041 /* PuntersEdgeDailyLimit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45BDDCCAB5B1711AF56C0022 /* PuntersEdgeDailyLimit.swift */; };
+		C4C9988DC6255FE93489C9A4 /* HistoryList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 242994C3DD01A8B01F3D7BAB /* HistoryList.swift */; };
+		C6BCB94E147E044CD9185EBF /* SettleResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B1833ACABDA0A899D7B59FD /* SettleResultView.swift */; };
+		C9D660A18B28A03178E9D3B6 /* Runner.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB7997CE6AFDA1F8D4470368 /* Runner.swift */; };
+		CBF2B0E90EF8C86532A09822 /* NetworkErrorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD1E884323642CD333034BCB /* NetworkErrorTests.swift */; };
+		CC5CB2DE66230749CA85E709 /* HistoryComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A144A702F88DA3965434A659 /* HistoryComponents.swift */; };
+		CEB0EB03999C3CA8465852E6 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A4F30319A5AA34B5A7B435 /* Theme.swift */; };
+		CFAB7AC1A4D00378C2740162 /* TracksSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1309A03BDD48D5D9A31FB3E /* TracksSettingsView.swift */; };
+		D1A5A4C31EB3482A75781B54 /* RaceBucket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A5A29FF540C3500CE9A25A /* RaceBucket.swift */; };
+		D39BE10FC5C4D7E8678F44B2 /* puntersedge-results.json in Resources */ = {isa = PBXBuildFile; fileRef = F9885F4DB4637C5CE8F50CE2 /* puntersedge-results.json */; };
+		D3E8B562313B0E64BDFDE4D7 /* ResultSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC8F330213D45B68883FCA64 /* ResultSource.swift */; };
+		D3F09D937FAFAA4AAC01A080 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FE96FE78CFEEDDCB51A8546 /* SettingsView.swift */; };
+		D6961C019F843256B1F5C3B6 /* ResultsDiskCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = B71D9F7FBC6E13CF073903C3 /* ResultsDiskCache.swift */; };
+		D6B2217B22FDA637311EA03B /* MarketScoreEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5753BAA03C618957D59F1FA6 /* MarketScoreEngine.swift */; };
+		D80197D56AB51BD1C6997CCD /* PuntersEdgeCardMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 772A39050CC067FAE1046821 /* PuntersEdgeCardMapper.swift */; };
+		D83ADFD23042903EC33A27F8 /* ScoreboardStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1794941A571871EDF63A3761 /* ScoreboardStats.swift */; };
+		D9522C20754D80CA909A50B7 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF1BB137528CA79640D4973F /* AppEnvironment.swift */; };
+		DA51732196BCC8336EC300F0 /* TipRecordSettlementService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0EE6ECA745522909E4DA3C4 /* TipRecordSettlementService.swift */; };
+		DDFCBB39C4A4095BC2963134 /* RaceSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCBF02AB5E6F28AF9AB8F75B /* RaceSelectorView.swift */; };
+		DF9E7D1473947A3EA2BEB79B /* TipCheckerSchemaV2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D93EB5B9374E1760650FE3 /* TipCheckerSchemaV2.swift */; };
+		E446390B3D1468172B484AB5 /* CoffeeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BC57830E58A79E9754FF924 /* CoffeeStore.swift */; };
+		E584AF600AF4DCC636AAEBA3 /* PuntersEdgeClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52F87505CAF267C812F6E278 /* PuntersEdgeClientTests.swift */; };
+		E6773FF36185A071DA9C494A /* TipRecord+Sync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FA93DB7F45D6EF7C91843DE /* TipRecord+Sync.swift */; };
+		E8B2FF9D4F23FF7D58DD7C73 /* PuntersEdgeWire.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72B0555720914D505EEAAA41 /* PuntersEdgeWire.swift */; };
+		EA1C0228C73E84909BF03FB0 /* HistoryLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9707AF6E1EDBF74C2AF3615 /* HistoryLogView.swift */; };
+		F3343FE4176ABB5C5E58D916 /* SourcePrecedenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1172F7E078B2AF8F1F834D4D /* SourcePrecedenceTests.swift */; };
+		F3DCA05FAC2349994F359784 /* HistoryListTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C5236F3D7C5AA1F21676C77 /* HistoryListTests.swift */; };
+		F4D05A3F673C8072CB2ACE77 /* TipFormListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 467957FFDA45979D4DED0DD2 /* TipFormListView.swift */; };
+		F5CDF8F9254502DA3033E649 /* RunnerBadges.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA2E09AFF3F07E278D60691B /* RunnerBadges.swift */; };
+		F5CFF9043166D99D0409AB8B /* TipCheckerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADA352384C57B78573CF0F95 /* TipCheckerUITests.swift */; };
+		F62F8FD6B83AA264913BBE47 /* Ordinal.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5F8AEA5DB63F3774FAC963C /* Ordinal.swift */; };
+		F73C7D29749F1F0D12F87E2B /* Meeting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 163F9789ACE6505821125549 /* Meeting.swift */; };
+		F76E0FD34B87C81A2FECA8F5 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 3CB51D56F8BCA58C58793A17 /* README.md */; };
+		F7BD51705E034325051F8AEA /* RaceHistorySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24373B352E45A88787254D1 /* RaceHistorySettingsView.swift */; };
+		F8821BBEE57E67CCF93D43F5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEA857D3D91925B70B9BEF5A /* Assets.xcassets */; };
+		FB89FDE00E9E80FECEEC9A77 /* Providers.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC17EA949BFCCE13EDD0D046 /* Providers.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B69A56C837DFBF1A5C3EC013 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D7E98D846F4E8A184DF27FB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4FF752997F50B1FE8A20BC13;
+			remoteInfo = TipChecker;
+		};
+		E56C1890343F5AAA291BD482 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D7E98D846F4E8A184DF27FB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4FF752997F50B1FE8A20BC13;
+			remoteInfo = TipChecker;
+		};
+		F9EE11EFFBFD7964185719D8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D7E98D846F4E8A184DF27FB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4FF752997F50B1FE8A20BC13;
+			remoteInfo = TipChecker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00D2833EFC5B8F70B0E08703 /* TipCheckerSchemaV1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCheckerSchemaV1.swift; sourceTree = "<group>"; };
+		01D7F702ED7571536940C0A4 /* RaceDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceDetailViewModel.swift; sourceTree = "<group>"; };
+		024B74A22BE9AEEAB44032A2 /* TipCheckerScreenshots.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TipCheckerScreenshots.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A1F9DF3C30CDDC0203CD5AA /* RaceDetailScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceDetailScreen.swift; sourceTree = "<group>"; };
+		0BE4E4E1C1124C956675F19C /* FormScoreEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormScoreEngine.swift; sourceTree = "<group>"; };
+		0C0FAD29FD7FE8B093C6E980 /* MockProviders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockProviders.swift; sourceTree = "<group>"; };
+		0C5236F3D7C5AA1F21676C77 /* HistoryListTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryListTests.swift; sourceTree = "<group>"; };
+		1172F7E078B2AF8F1F834D4D /* SourcePrecedenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourcePrecedenceTests.swift; sourceTree = "<group>"; };
+		11C32B667317AC38779B0041 /* RunnerSortOrderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerSortOrderTests.swift; sourceTree = "<group>"; };
+		13663EFA75B6B8A45EF17ED2 /* MarketScoreEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketScoreEngineTests.swift; sourceTree = "<group>"; };
+		163F9789ACE6505821125549 /* Meeting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meeting.swift; sourceTree = "<group>"; };
+		1794941A571871EDF63A3761 /* ScoreboardStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreboardStats.swift; sourceTree = "<group>"; };
+		1860D56CE239B12782F30919 /* RaceSelectorViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceSelectorViewModelTests.swift; sourceTree = "<group>"; };
+		1FE96FE78CFEEDDCB51A8546 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		22459E69343A6D744C0A99A3 /* TippedRaceRefresher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TippedRaceRefresher.swift; sourceTree = "<group>"; };
+		2336A06FBF16D9CF78730F9F /* TipCheckerUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TipCheckerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2352191B41B427F783724364 /* ScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTests.swift; sourceTree = "<group>"; };
+		242994C3DD01A8B01F3D7BAB /* HistoryList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryList.swift; sourceTree = "<group>"; };
+		25FCBA934C26962860308908 /* RaceSelectorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceSelectorViewModel.swift; sourceTree = "<group>"; };
+		26F5524DF58CC5FE896E858D /* HistoricalRaceResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoricalRaceResult.swift; sourceTree = "<group>"; };
+		30D93EB5B9374E1760650FE3 /* TipCheckerSchemaV2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCheckerSchemaV2.swift; sourceTree = "<group>"; };
+		3510D1670FB7647C59388D3C /* puntersedge-best-odds.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "puntersedge-best-odds.json"; sourceTree = "<group>"; };
+		3B1833ACABDA0A899D7B59FD /* SettleResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettleResultView.swift; sourceTree = "<group>"; };
+		3BB3EA2E4B1BB79445F5B027 /* AdvancedSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdvancedSettingsView.swift; sourceTree = "<group>"; };
+		3CB51D56F8BCA58C58793A17 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		3E5BC2BC95E2573BA7D01DCF /* PuntersEdgeMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuntersEdgeMapper.swift; sourceTree = "<group>"; };
+		3F1B97D92B6567B7728D19A7 /* APIKeyField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIKeyField.swift; sourceTree = "<group>"; };
+		45BDDCCAB5B1711AF56C0022 /* PuntersEdgeDailyLimit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuntersEdgeDailyLimit.swift; sourceTree = "<group>"; };
+		4653572C55CB788C1623B502 /* ErrorDetailsDisclosure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorDetailsDisclosure.swift; sourceTree = "<group>"; };
+		467957FFDA45979D4DED0DD2 /* TipFormListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipFormListView.swift; sourceTree = "<group>"; };
+		4887AC8521BA65A9E5E3A7F2 /* PuntersEdgeClient+Form.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PuntersEdgeClient+Form.swift"; sourceTree = "<group>"; };
+		4A4F4C7F98649B0666E32B28 /* RacingCountry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RacingCountry.swift; sourceTree = "<group>"; };
+		4BE8022F11257E684C138E81 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		4CA5EADA72F777B92908FEAB /* CountriesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountriesTests.swift; sourceTree = "<group>"; };
+		5213926215CA4E9D6287EA57 /* TestData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestData.swift; sourceTree = "<group>"; };
+		52F87505CAF267C812F6E278 /* PuntersEdgeClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuntersEdgeClientTests.swift; sourceTree = "<group>"; };
+		54394494FA12877D0AD29D03 /* SettleResultInputTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettleResultInputTests.swift; sourceTree = "<group>"; };
+		56DEE7B80F99B85E830FAD4E /* FailureAndDataEdgeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FailureAndDataEdgeTests.swift; sourceTree = "<group>"; };
+		573C34513CFE624257927EB2 /* CoffeeSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoffeeSection.swift; sourceTree = "<group>"; };
+		5753BAA03C618957D59F1FA6 /* MarketScoreEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketScoreEngine.swift; sourceTree = "<group>"; };
+		5A2A31FCC75626C7F6322AF4 /* HistoricalImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoricalImportService.swift; sourceTree = "<group>"; };
+		5B9F56C2B57D0AC756FCE7C2 /* AppActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppActions.swift; sourceTree = "<group>"; };
+		5C5C1B2AE5CBA1A051A86CD0 /* PuntersEdgeClient+Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PuntersEdgeClient+Card.swift"; sourceTree = "<group>"; };
+		5C8BA98A7BD50525A408196F /* TipFormStubRace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipFormStubRace.swift; sourceTree = "<group>"; };
+		5D1C54A3D11C99450498C462 /* RunnerBadgesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerBadgesTests.swift; sourceTree = "<group>"; };
+		5D305624618F1D3C3C7FEE4A /* StoreLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreLoader.swift; sourceTree = "<group>"; };
+		5EB9D87D5AD8080BEFE9D7A6 /* PuntersEdgeCardWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuntersEdgeCardWire.swift; sourceTree = "<group>"; };
+		5FA93DB7F45D6EF7C91843DE /* TipRecord+Sync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TipRecord+Sync.swift"; sourceTree = "<group>"; };
+		6144305C5C29C6F58FB8616E /* TippedRaceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TippedRaceTests.swift; sourceTree = "<group>"; };
+		61EAD09CF3DC267C9B3C84E8 /* TipRecordSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipRecordSyncTests.swift; sourceTree = "<group>"; };
+		622C28422A5CABCB4C510E30 /* RaceClassifierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceClassifierTests.swift; sourceTree = "<group>"; };
+		65CE645D20C9FAF28F289DBF /* RaceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceDetailView.swift; sourceTree = "<group>"; };
+		68016C25A31CFC44E1BA3866 /* RaceDetailViewModel+Summary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RaceDetailViewModel+Summary.swift"; sourceTree = "<group>"; };
+		6A4621DF64EA51E474F39E4C /* TipFormListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipFormListViewModelTests.swift; sourceTree = "<group>"; };
+		6CB0270BD8F4CF0A9BA3584A /* StubURLProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StubURLProtocol.swift; sourceTree = "<group>"; };
+		6F3A80CC36FA6ABD4911DEC0 /* TipChecker.storekit */ = {isa = PBXFileReference; path = TipChecker.storekit; sourceTree = "<group>"; };
+		72B0555720914D505EEAAA41 /* PuntersEdgeWire.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuntersEdgeWire.swift; sourceTree = "<group>"; };
+		7511F7C73EF408A3B42C4585 /* PlaceResultTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceResultTests.swift; sourceTree = "<group>"; };
+		772A39050CC067FAE1046821 /* PuntersEdgeCardMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuntersEdgeCardMapper.swift; sourceTree = "<group>"; };
+		787653C6D9507A4B981925B1 /* AccountsSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountsSettingsView.swift; sourceTree = "<group>"; };
+		83A5A29FF540C3500CE9A25A /* RaceBucket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceBucket.swift; sourceTree = "<group>"; };
+		8438D0C2984849AED6F6C07A /* RunnerSortOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerSortOrder.swift; sourceTree = "<group>"; };
+		8571E4DA28B40E6A011CF9D2 /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		87DED72C529275E9050D63B1 /* PuntersEdgeDailyLimitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuntersEdgeDailyLimitTests.swift; sourceTree = "<group>"; };
+		88029A4410C08B915FA4BCE1 /* TipCheckerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCheckerApp.swift; sourceTree = "<group>"; };
+		8B9CABFFE2953B1AD2D65399 /* NetworkSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkSession.swift; sourceTree = "<group>"; };
+		8C81D5B0B963B3A7253C3717 /* TipFormDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipFormDetailView.swift; sourceTree = "<group>"; };
+		8D75032E263A85FB57832075 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		8E0A877B7FF1B0CE731CB997 /* SettingsModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsModelTests.swift; sourceTree = "<group>"; };
+		8F255B45D596D2259D69F112 /* APICredentials.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APICredentials.swift; sourceTree = "<group>"; };
+		93C3AF267419FFF44E5AC0D8 /* PredictionVsResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PredictionVsResultView.swift; sourceTree = "<group>"; };
+		944D84119B5B41122DE99E4C /* TipRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipRecord.swift; sourceTree = "<group>"; };
+		9A2A94EA0FAD08EBA2848E2A /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		9B1F220FC0F8082889905882 /* TipCheckerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TipCheckerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9BC57830E58A79E9754FF924 /* CoffeeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoffeeStore.swift; sourceTree = "<group>"; };
+		9BFAB7FFA0B258B106C25E96 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		9DA884E76010AFD124069CD1 /* FlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowLayout.swift; sourceTree = "<group>"; };
+		9F7F9CC58F12E117DE588A5C /* DataEraser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataEraser.swift; sourceTree = "<group>"; };
+		A144A702F88DA3965434A659 /* HistoryComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryComponents.swift; sourceTree = "<group>"; };
+		A55A60F5FA4896DCA2B631E6 /* puntersedge-events.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "puntersedge-events.json"; sourceTree = "<group>"; };
+		A996B461B4CB864CFADB8109 /* AUCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AUCalendar.swift; sourceTree = "<group>"; };
+		AA29640BE45471E8293529BF /* VenueName.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VenueName.swift; sourceTree = "<group>"; };
+		ADA352384C57B78573CF0F95 /* TipCheckerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCheckerUITests.swift; sourceTree = "<group>"; };
+		ADDFD33881D18D6C688702B7 /* ScratchedTipTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScratchedTipTests.swift; sourceTree = "<group>"; };
+		AEA857D3D91925B70B9BEF5A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B408CC289BECD23598878C49 /* TipCheckerSchemaV4.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCheckerSchemaV4.swift; sourceTree = "<group>"; };
+		B48E8ABCFAB52C7E118376B2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B71D9F7FBC6E13CF073903C3 /* ResultsDiskCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsDiskCache.swift; sourceTree = "<group>"; };
+		B9707AF6E1EDBF74C2AF3615 /* HistoryLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryLogView.swift; sourceTree = "<group>"; };
+		BB8A233349AE6EBC87802862 /* StoreRecoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreRecoveryView.swift; sourceTree = "<group>"; };
+		BBD848630ED77A87AD326C83 /* RaceSelectorComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceSelectorComponents.swift; sourceTree = "<group>"; };
+		BDC2B41838510DF4DB0D5557 /* RaceListFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceListFilter.swift; sourceTree = "<group>"; };
+		BE9653E219093E06257E7EC5 /* PuntersEdgeCardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuntersEdgeCardTests.swift; sourceTree = "<group>"; };
+		C3A4F30319A5AA34B5A7B435 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		C594D654933DB70E72E940DB /* BaseRateStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseRateStoreTests.swift; sourceTree = "<group>"; };
+		C78822AAF72749A665492350 /* RunnerCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerCard.swift; sourceTree = "<group>"; };
+		CB7997CE6AFDA1F8D4470368 /* Runner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Runner.swift; sourceTree = "<group>"; };
+		CBC7A98F052DA7B3A13A671C /* RaceType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceType.swift; sourceTree = "<group>"; };
+		CCC1921F532DF3871879ED3A /* PuntersEdgeClient+Odds.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PuntersEdgeClient+Odds.swift"; sourceTree = "<group>"; };
+		D123B2BE98CFBEEA5E92E870 /* AppEnvironmentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironmentTests.swift; sourceTree = "<group>"; };
+		D1309A03BDD48D5D9A31FB3E /* TracksSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TracksSettingsView.swift; sourceTree = "<group>"; };
+		D1CE04307FCEC45842C98B3E /* SettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsModel.swift; sourceTree = "<group>"; };
+		D4FC3F2932085FD094823276 /* FormScoringTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormScoringTests.swift; sourceTree = "<group>"; };
+		D7B6DD0EC19B2583F98731EC /* TipChecker.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TipChecker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB3DE4FFA30D249A755C4317 /* FormComparisonExplainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormComparisonExplainer.swift; sourceTree = "<group>"; };
+		DC1B626673591AD52BCEFF52 /* puntersedge-acceptances.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "puntersedge-acceptances.json"; sourceTree = "<group>"; };
+		DCC7663D96D980ACFD3209CF /* SettleResultInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettleResultInput.swift; sourceTree = "<group>"; };
+		DF1BB137528CA79640D4973F /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		E00F70290C855FAEDDC52A65 /* TipRecord+Result.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TipRecord+Result.swift"; sourceTree = "<group>"; };
+		E2D9376B7330E524C1F23A72 /* PuntersEdgeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuntersEdgeClient.swift; sourceTree = "<group>"; };
+		E49C14E083059EAFEDDF28A4 /* CoffeeStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoffeeStoreTests.swift; sourceTree = "<group>"; };
+		E6064CB6BE46C1CFE32F6C74 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		E6E44CE9431DEAFF3E565E17 /* ScoreboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreboardView.swift; sourceTree = "<group>"; };
+		EA2E09AFF3F07E278D60691B /* RunnerBadges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunnerBadges.swift; sourceTree = "<group>"; };
+		EB7A297123722A7FE6726D9C /* SettlementAndImportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettlementAndImportTests.swift; sourceTree = "<group>"; };
+		EBE1B28105BC0CB21DC909F4 /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
+		EC17EA949BFCCE13EDD0D046 /* Providers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Providers.swift; sourceTree = "<group>"; };
+		EDA913C9573AB221EA70710B /* TipCheckerSchemaV3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCheckerSchemaV3.swift; sourceTree = "<group>"; };
+		EE021B601010E8F6DB8C61D5 /* StoreRecoveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreRecoveryTests.swift; sourceTree = "<group>"; };
+		EE3BD70A4FCAAC05588A2A95 /* RaceDetailViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceDetailViewModelTests.swift; sourceTree = "<group>"; };
+		EF820099829DD76E37427BC7 /* KeyGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyGuide.swift; sourceTree = "<group>"; };
+		F0EE6ECA745522909E4DA3C4 /* TipRecordSettlementService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipRecordSettlementService.swift; sourceTree = "<group>"; };
+		F24373B352E45A88787254D1 /* RaceHistorySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceHistorySettingsView.swift; sourceTree = "<group>"; };
+		F3702AA4B0A9E3EE993059F7 /* TipMeasurementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipMeasurementTests.swift; sourceTree = "<group>"; };
+		F3F4775C748FA163970AC920 /* NetworkSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkSessionTests.swift; sourceTree = "<group>"; };
+		F43DA16D2B03697FF2EEA885 /* RaceDetailViewModel+History.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RaceDetailViewModel+History.swift"; sourceTree = "<group>"; };
+		F4515208096A36568FEA91AD /* DataEraserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataEraserTests.swift; sourceTree = "<group>"; };
+		F481D488BE25A7BA03CC2746 /* BaseRateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseRateStore.swift; sourceTree = "<group>"; };
+		F5F8AEA5DB63F3774FAC963C /* Ordinal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ordinal.swift; sourceTree = "<group>"; };
+		F640DE3BC3346803CFD5BE6A /* puntersedge-best-odds-day.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "puntersedge-best-odds-day.json"; sourceTree = "<group>"; };
+		F91FFCEFBA42562CFEFFC2A3 /* puntersedge-form.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "puntersedge-form.json"; sourceTree = "<group>"; };
+		F927AC85310864273C4F4BFB /* TipFormListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipFormListViewModel.swift; sourceTree = "<group>"; };
+		F9885F4DB4637C5CE8F50CE2 /* puntersedge-results.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "puntersedge-results.json"; sourceTree = "<group>"; };
+		FC8F330213D45B68883FCA64 /* ResultSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultSource.swift; sourceTree = "<group>"; };
+		FCBF02AB5E6F28AF9AB8F75B /* RaceSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceSelectorView.swift; sourceTree = "<group>"; };
+		FD1E884323642CD333034BCB /* NetworkErrorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkErrorTests.swift; sourceTree = "<group>"; };
+		FFDBB03F6E838870DD9F964F /* KeychainStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStoreTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0FDF61A828375C562303BB4A /* RaceSelector */ = {
+			isa = PBXGroup;
+			children = (
+				BDC2B41838510DF4DB0D5557 /* RaceListFilter.swift */,
+				BBD848630ED77A87AD326C83 /* RaceSelectorComponents.swift */,
+				FCBF02AB5E6F28AF9AB8F75B /* RaceSelectorView.swift */,
+				25FCBA934C26962860308908 /* RaceSelectorViewModel.swift */,
+			);
+			path = RaceSelector;
+			sourceTree = "<group>";
+		};
+		10B3B6D7065DAB578F8E5F9D /* Scoring */ = {
+			isa = PBXGroup;
+			children = (
+				F481D488BE25A7BA03CC2746 /* BaseRateStore.swift */,
+				DB3DE4FFA30D249A755C4317 /* FormComparisonExplainer.swift */,
+				0BE4E4E1C1124C956675F19C /* FormScoreEngine.swift */,
+				5753BAA03C618957D59F1FA6 /* MarketScoreEngine.swift */,
+				1794941A571871EDF63A3761 /* ScoreboardStats.swift */,
+			);
+			path = Scoring;
+			sourceTree = "<group>";
+		};
+		37B939EE02159C7C49E9ABF0 /* TipForm */ = {
+			isa = PBXGroup;
+			children = (
+				8C81D5B0B963B3A7253C3717 /* TipFormDetailView.swift */,
+				467957FFDA45979D4DED0DD2 /* TipFormListView.swift */,
+				F927AC85310864273C4F4BFB /* TipFormListViewModel.swift */,
+			);
+			path = TipForm;
+			sourceTree = "<group>";
+		};
+		4005F95FAFF973D00C805463 /* TipCheckerTests */ = {
+			isa = PBXGroup;
+			children = (
+				D123B2BE98CFBEEA5E92E870 /* AppEnvironmentTests.swift */,
+				C594D654933DB70E72E940DB /* BaseRateStoreTests.swift */,
+				E49C14E083059EAFEDDF28A4 /* CoffeeStoreTests.swift */,
+				4CA5EADA72F777B92908FEAB /* CountriesTests.swift */,
+				F4515208096A36568FEA91AD /* DataEraserTests.swift */,
+				56DEE7B80F99B85E830FAD4E /* FailureAndDataEdgeTests.swift */,
+				D4FC3F2932085FD094823276 /* FormScoringTests.swift */,
+				0C5236F3D7C5AA1F21676C77 /* HistoryListTests.swift */,
+				FFDBB03F6E838870DD9F964F /* KeychainStoreTests.swift */,
+				13663EFA75B6B8A45EF17ED2 /* MarketScoreEngineTests.swift */,
+				FD1E884323642CD333034BCB /* NetworkErrorTests.swift */,
+				F3F4775C748FA163970AC920 /* NetworkSessionTests.swift */,
+				7511F7C73EF408A3B42C4585 /* PlaceResultTests.swift */,
+				BE9653E219093E06257E7EC5 /* PuntersEdgeCardTests.swift */,
+				52F87505CAF267C812F6E278 /* PuntersEdgeClientTests.swift */,
+				87DED72C529275E9050D63B1 /* PuntersEdgeDailyLimitTests.swift */,
+				622C28422A5CABCB4C510E30 /* RaceClassifierTests.swift */,
+				EE3BD70A4FCAAC05588A2A95 /* RaceDetailViewModelTests.swift */,
+				1860D56CE239B12782F30919 /* RaceSelectorViewModelTests.swift */,
+				5D1C54A3D11C99450498C462 /* RunnerBadgesTests.swift */,
+				11C32B667317AC38779B0041 /* RunnerSortOrderTests.swift */,
+				ADDFD33881D18D6C688702B7 /* ScratchedTipTests.swift */,
+				8E0A877B7FF1B0CE731CB997 /* SettingsModelTests.swift */,
+				EB7A297123722A7FE6726D9C /* SettlementAndImportTests.swift */,
+				54394494FA12877D0AD29D03 /* SettleResultInputTests.swift */,
+				1172F7E078B2AF8F1F834D4D /* SourcePrecedenceTests.swift */,
+				EE021B601010E8F6DB8C61D5 /* StoreRecoveryTests.swift */,
+				6A4621DF64EA51E474F39E4C /* TipFormListViewModelTests.swift */,
+				F3702AA4B0A9E3EE993059F7 /* TipMeasurementTests.swift */,
+				6144305C5C29C6F58FB8616E /* TippedRaceTests.swift */,
+				61EAD09CF3DC267C9B3C84E8 /* TipRecordSyncTests.swift */,
+				61C6285BA9138BA87EB17082 /* Fixtures */,
+				691C39B0640CBB90143467AE /* Support */,
+			);
+			path = TipCheckerTests;
+			sourceTree = "<group>";
+		};
+		45A9AE037A620735F54CEA10 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D7B6DD0EC19B2583F98731EC /* TipChecker.app */,
+				024B74A22BE9AEEAB44032A2 /* TipCheckerScreenshots.xctest */,
+				9B1F220FC0F8082889905882 /* TipCheckerTests.xctest */,
+				2336A06FBF16D9CF78730F9F /* TipCheckerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4F96133B6368F32A0EEBEDE4 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3F1B97D92B6567B7728D19A7 /* APIKeyField.swift */,
+				4653572C55CB788C1623B502 /* ErrorDetailsDisclosure.swift */,
+				9DA884E76010AFD124069CD1 /* FlowLayout.swift */,
+				EF820099829DD76E37427BC7 /* KeyGuide.swift */,
+				93C3AF267419FFF44E5AC0D8 /* PredictionVsResultView.swift */,
+				C3A4F30319A5AA34B5A7B435 /* Theme.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		55A2AEDC5A96069C64DD83D4 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				9BC57830E58A79E9754FF924 /* CoffeeStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		568F8647E5B85C90C770E880 /* Bucketing */ = {
+			isa = PBXGroup;
+			children = (
+				83A5A29FF540C3500CE9A25A /* RaceBucket.swift */,
+			);
+			path = Bucketing;
+			sourceTree = "<group>";
+		};
+		605C3D12623426D7BF44D309 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A996B461B4CB864CFADB8109 /* AUCalendar.swift */,
+				F5F8AEA5DB63F3774FAC963C /* Ordinal.swift */,
+				4A4F4C7F98649B0666E32B28 /* RacingCountry.swift */,
+				FC8F330213D45B68883FCA64 /* ResultSource.swift */,
+				DCC7663D96D980ACFD3209CF /* SettleResultInput.swift */,
+				5C8BA98A7BD50525A408196F /* TipFormStubRace.swift */,
+				AA29640BE45471E8293529BF /* VenueName.swift */,
+				568F8647E5B85C90C770E880 /* Bucketing */,
+				93DF65AF3BC86E7469C2B9A2 /* Domain */,
+				D5F317412893B2619C69CD95 /* Persistence */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		61C6285BA9138BA87EB17082 /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				DC1B626673591AD52BCEFF52 /* puntersedge-acceptances.json */,
+				F640DE3BC3346803CFD5BE6A /* puntersedge-best-odds-day.json */,
+				3510D1670FB7647C59388D3C /* puntersedge-best-odds.json */,
+				A55A60F5FA4896DCA2B631E6 /* puntersedge-events.json */,
+				F91FFCEFBA42562CFEFFC2A3 /* puntersedge-form.json */,
+				F9885F4DB4637C5CE8F50CE2 /* puntersedge-results.json */,
+				3CB51D56F8BCA58C58793A17 /* README.md */,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+		66923FBD4777AE19CB8E6DDD /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E6064CB6BE46C1CFE32F6C74 /* RootView.swift */,
+				BB8A233349AE6EBC87802862 /* StoreRecoveryView.swift */,
+				4F96133B6368F32A0EEBEDE4 /* Components */,
+				AF5980490860FB266B42D57D /* Field */,
+				7887FFDBCE50E781F30542DB /* History */,
+				0FDF61A828375C562303BB4A /* RaceSelector */,
+				C71852FB5E37EAB1B1B47CCD /* Settings */,
+				37B939EE02159C7C49E9ABF0 /* TipForm */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		691C39B0640CBB90143467AE /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				6CB0270BD8F4CF0A9BA3584A /* StubURLProtocol.swift */,
+				5213926215CA4E9D6287EA57 /* TestData.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		7887FFDBCE50E781F30542DB /* History */ = {
+			isa = PBXGroup;
+			children = (
+				A144A702F88DA3965434A659 /* HistoryComponents.swift */,
+				242994C3DD01A8B01F3D7BAB /* HistoryList.swift */,
+				B9707AF6E1EDBF74C2AF3615 /* HistoryLogView.swift */,
+				E6E44CE9431DEAFF3E565E17 /* ScoreboardView.swift */,
+				3B1833ACABDA0A899D7B59FD /* SettleResultView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		884D54AFE84EE030F739FE48 = {
+			isa = PBXGroup;
+			children = (
+				CB80E64A30B852CDC75FB1A8 /* TipChecker */,
+				FD128FCCC3C3F29A295E5AF6 /* TipCheckerScreenshots */,
+				4005F95FAFF973D00C805463 /* TipCheckerTests */,
+				886127093C95E3FEC44650CA /* TipCheckerUITests */,
+				45A9AE037A620735F54CEA10 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		886127093C95E3FEC44650CA /* TipCheckerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				ADA352384C57B78573CF0F95 /* TipCheckerUITests.swift */,
+			);
+			path = TipCheckerUITests;
+			sourceTree = "<group>";
+		};
+		93DF65AF3BC86E7469C2B9A2 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				163F9789ACE6505821125549 /* Meeting.swift */,
+				CBC7A98F052DA7B3A13A671C /* RaceType.swift */,
+				CB7997CE6AFDA1F8D4470368 /* Runner.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		998EE792E8EB5123A50F1C99 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				5B9F56C2B57D0AC756FCE7C2 /* AppActions.swift */,
+				DF1BB137528CA79640D4973F /* AppEnvironment.swift */,
+				EBE1B28105BC0CB21DC909F4 /* AppPreferences.swift */,
+				88029A4410C08B915FA4BCE1 /* TipCheckerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AF5980490860FB266B42D57D /* Field */ = {
+			isa = PBXGroup;
+			children = (
+				0A1F9DF3C30CDDC0203CD5AA /* RaceDetailScreen.swift */,
+				65CE645D20C9FAF28F289DBF /* RaceDetailView.swift */,
+				01D7F702ED7571536940C0A4 /* RaceDetailViewModel.swift */,
+				F43DA16D2B03697FF2EEA885 /* RaceDetailViewModel+History.swift */,
+				68016C25A31CFC44E1BA3866 /* RaceDetailViewModel+Summary.swift */,
+				EA2E09AFF3F07E278D60691B /* RunnerBadges.swift */,
+				C78822AAF72749A665492350 /* RunnerCard.swift */,
+				8438D0C2984849AED6F6C07A /* RunnerSortOrder.swift */,
+			);
+			path = Field;
+			sourceTree = "<group>";
+		};
+		B5C8D712C1DADF01184F4485 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AEA857D3D91925B70B9BEF5A /* Assets.xcassets */,
+				4BE8022F11257E684C138E81 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		BDEF6428C36E8E33AEBA56A8 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				9F7F9CC58F12E117DE588A5C /* DataEraser.swift */,
+				5A2A31FCC75626C7F6322AF4 /* HistoricalImportService.swift */,
+				8D75032E263A85FB57832075 /* PersistenceController.swift */,
+				5D305624618F1D3C3C7FEE4A /* StoreLoader.swift */,
+				00D2833EFC5B8F70B0E08703 /* TipCheckerSchemaV1.swift */,
+				30D93EB5B9374E1760650FE3 /* TipCheckerSchemaV2.swift */,
+				EDA913C9573AB221EA70710B /* TipCheckerSchemaV3.swift */,
+				B408CC289BECD23598878C49 /* TipCheckerSchemaV4.swift */,
+				22459E69343A6D744C0A99A3 /* TippedRaceRefresher.swift */,
+				F0EE6ECA745522909E4DA3C4 /* TipRecordSettlementService.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		C71852FB5E37EAB1B1B47CCD /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				787653C6D9507A4B981925B1 /* AccountsSettingsView.swift */,
+				3BB3EA2E4B1BB79445F5B027 /* AdvancedSettingsView.swift */,
+				573C34513CFE624257927EB2 /* CoffeeSection.swift */,
+				F24373B352E45A88787254D1 /* RaceHistorySettingsView.swift */,
+				D1CE04307FCEC45842C98B3E /* SettingsModel.swift */,
+				1FE96FE78CFEEDDCB51A8546 /* SettingsView.swift */,
+				8571E4DA28B40E6A011CF9D2 /* SetupView.swift */,
+				D1309A03BDD48D5D9A31FB3E /* TracksSettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		CB80E64A30B852CDC75FB1A8 /* TipChecker */ = {
+			isa = PBXGroup;
+			children = (
+				B48E8ABCFAB52C7E118376B2 /* Info.plist */,
+				6F3A80CC36FA6ABD4911DEC0 /* TipChecker.storekit */,
+				998EE792E8EB5123A50F1C99 /* App */,
+				605C3D12623426D7BF44D309 /* Models */,
+				D0F482EF009F667479A92444 /* Networking */,
+				BDEF6428C36E8E33AEBA56A8 /* Persistence */,
+				B5C8D712C1DADF01184F4485 /* Resources */,
+				10B3B6D7065DAB578F8E5F9D /* Scoring */,
+				55A2AEDC5A96069C64DD83D4 /* Store */,
+				66923FBD4777AE19CB8E6DDD /* Views */,
+			);
+			path = TipChecker;
+			sourceTree = "<group>";
+		};
+		D0F482EF009F667479A92444 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				8F255B45D596D2259D69F112 /* APICredentials.swift */,
+				9A2A94EA0FAD08EBA2848E2A /* KeychainStore.swift */,
+				0C0FAD29FD7FE8B093C6E980 /* MockProviders.swift */,
+				9BFAB7FFA0B258B106C25E96 /* NetworkError.swift */,
+				8B9CABFFE2953B1AD2D65399 /* NetworkSession.swift */,
+				EC17EA949BFCCE13EDD0D046 /* Providers.swift */,
+				772A39050CC067FAE1046821 /* PuntersEdgeCardMapper.swift */,
+				5EB9D87D5AD8080BEFE9D7A6 /* PuntersEdgeCardWire.swift */,
+				E2D9376B7330E524C1F23A72 /* PuntersEdgeClient.swift */,
+				5C5C1B2AE5CBA1A051A86CD0 /* PuntersEdgeClient+Card.swift */,
+				4887AC8521BA65A9E5E3A7F2 /* PuntersEdgeClient+Form.swift */,
+				CCC1921F532DF3871879ED3A /* PuntersEdgeClient+Odds.swift */,
+				45BDDCCAB5B1711AF56C0022 /* PuntersEdgeDailyLimit.swift */,
+				3E5BC2BC95E2573BA7D01DCF /* PuntersEdgeMapper.swift */,
+				72B0555720914D505EEAAA41 /* PuntersEdgeWire.swift */,
+				B71D9F7FBC6E13CF073903C3 /* ResultsDiskCache.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		D5F317412893B2619C69CD95 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				26F5524DF58CC5FE896E858D /* HistoricalRaceResult.swift */,
+				944D84119B5B41122DE99E4C /* TipRecord.swift */,
+				E00F70290C855FAEDDC52A65 /* TipRecord+Result.swift */,
+				5FA93DB7F45D6EF7C91843DE /* TipRecord+Sync.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		FD128FCCC3C3F29A295E5AF6 /* TipCheckerScreenshots */ = {
+			isa = PBXGroup;
+			children = (
+				2352191B41B427F783724364 /* ScreenshotTests.swift */,
+			);
+			path = TipCheckerScreenshots;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		26CC64E4CD9E074E7413C5FB /* TipCheckerScreenshots */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 53C04459DE5043842DD6F1AF /* Build configuration list for PBXNativeTarget "TipCheckerScreenshots" */;
+			buildPhases = (
+				6B6E268876973BAF112E5E22 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				83FE97D957C1038873DFB895 /* PBXTargetDependency */,
+			);
+			name = TipCheckerScreenshots;
+			packageProductDependencies = (
+			);
+			productName = TipCheckerScreenshots;
+			productReference = 024B74A22BE9AEEAB44032A2 /* TipCheckerScreenshots.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		4FF752997F50B1FE8A20BC13 /* TipChecker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EF2A948B449C00E046DDEEC7 /* Build configuration list for PBXNativeTarget "TipChecker" */;
+			buildPhases = (
+				078DB560113E9A977DEF00CF /* Sources */,
+				8C8FC2D110C96EE79CBD428B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TipChecker;
+			packageProductDependencies = (
+			);
+			productName = TipChecker;
+			productReference = D7B6DD0EC19B2583F98731EC /* TipChecker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		67B882BE85A1DF273A69A4BA /* TipCheckerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 298AEBB8BC8C440D1AED16EA /* Build configuration list for PBXNativeTarget "TipCheckerUITests" */;
+			buildPhases = (
+				70164DD0CE3759F1500A97E3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				52F1676978068E46963E510F /* PBXTargetDependency */,
+			);
+			name = TipCheckerUITests;
+			packageProductDependencies = (
+			);
+			productName = TipCheckerUITests;
+			productReference = 2336A06FBF16D9CF78730F9F /* TipCheckerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		827C4C878345C1AC203D7856 /* TipCheckerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4351FAF586438F4B886FB29D /* Build configuration list for PBXNativeTarget "TipCheckerTests" */;
+			buildPhases = (
+				49DB1B6762EB6D17D0606D5F /* Sources */,
+				F430C28BA2A0107D53D6F6E9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2522909693C3177829BAFE5A /* PBXTargetDependency */,
+			);
+			name = TipCheckerTests;
+			packageProductDependencies = (
+			);
+			productName = TipCheckerTests;
+			productReference = 9B1F220FC0F8082889905882 /* TipCheckerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5D7E98D846F4E8A184DF27FB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					26CC64E4CD9E074E7413C5FB = {
+						DevelopmentTeam = 6QTPKSJB67;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 4FF752997F50B1FE8A20BC13;
+					};
+					4FF752997F50B1FE8A20BC13 = {
+						DevelopmentTeam = 6QTPKSJB67;
+						ProvisioningStyle = Automatic;
+					};
+					67B882BE85A1DF273A69A4BA = {
+						DevelopmentTeam = 6QTPKSJB67;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 4FF752997F50B1FE8A20BC13;
+					};
+					827C4C878345C1AC203D7856 = {
+						DevelopmentTeam = 6QTPKSJB67;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CFB4DC5115BB1D90B200A37A /* Build configuration list for PBXProject "TipChecker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 884D54AFE84EE030F739FE48;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 45A9AE037A620735F54CEA10 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4FF752997F50B1FE8A20BC13 /* TipChecker */,
+				26CC64E4CD9E074E7413C5FB /* TipCheckerScreenshots */,
+				827C4C878345C1AC203D7856 /* TipCheckerTests */,
+				67B882BE85A1DF273A69A4BA /* TipCheckerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8C8FC2D110C96EE79CBD428B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8821BBEE57E67CCF93D43F5 /* Assets.xcassets in Resources */,
+				A5E937AF69642FE906512677 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F430C28BA2A0107D53D6F6E9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F76E0FD34B87C81A2FECA8F5 /* README.md in Resources */,
+				B94BF0A1F3DA66F13B33CF0D /* TipChecker.storekit in Resources */,
+				8B3174205FE1DE4DDA95C233 /* puntersedge-acceptances.json in Resources */,
+				3C285DBC1E8E8EF7A017208A /* puntersedge-best-odds-day.json in Resources */,
+				108C9BBE035313CF71373DB8 /* puntersedge-best-odds.json in Resources */,
+				65DE3843200E46CDC1472197 /* puntersedge-events.json in Resources */,
+				12AA60EAD2E2AAB31EFCA883 /* puntersedge-form.json in Resources */,
+				D39BE10FC5C4D7E8678F44B2 /* puntersedge-results.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		078DB560113E9A977DEF00CF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB6FFF5A7E076167AAF13405 /* APICredentials.swift in Sources */,
+				528C5E29494F62A468B983FF /* APIKeyField.swift in Sources */,
+				0F81D719E42146612C608E84 /* AUCalendar.swift in Sources */,
+				7960644135F11C466A6E1660 /* AccountsSettingsView.swift in Sources */,
+				A9B91A90711C5C8AD8B54C1E /* AdvancedSettingsView.swift in Sources */,
+				56D7A6D95EA67B5233C2F424 /* AppActions.swift in Sources */,
+				D9522C20754D80CA909A50B7 /* AppEnvironment.swift in Sources */,
+				06D606D25A0D99FE4B360DBB /* AppPreferences.swift in Sources */,
+				795A82F9E6B31EB20CEDDFB9 /* BaseRateStore.swift in Sources */,
+				707D98F4F974B38BB6ACEA3A /* CoffeeSection.swift in Sources */,
+				E446390B3D1468172B484AB5 /* CoffeeStore.swift in Sources */,
+				6DDD193BE3AE7495FF09163B /* DataEraser.swift in Sources */,
+				8B686C0581399B2587F28E7D /* ErrorDetailsDisclosure.swift in Sources */,
+				43C67407E8A3229E3618F6BF /* FlowLayout.swift in Sources */,
+				A7DFF9BD9463F94E52BDA2C0 /* FormComparisonExplainer.swift in Sources */,
+				15B28742D7B499981E036D00 /* FormScoreEngine.swift in Sources */,
+				436F946C8992882C579D7BAA /* HistoricalImportService.swift in Sources */,
+				2FE6AAEF9ED7359F59389E82 /* HistoricalRaceResult.swift in Sources */,
+				CC5CB2DE66230749CA85E709 /* HistoryComponents.swift in Sources */,
+				C4C9988DC6255FE93489C9A4 /* HistoryList.swift in Sources */,
+				EA1C0228C73E84909BF03FB0 /* HistoryLogView.swift in Sources */,
+				4CAAD3221BDB3D00E67CA354 /* KeyGuide.swift in Sources */,
+				37B729CE5638FFDF4D86F88E /* KeychainStore.swift in Sources */,
+				D6B2217B22FDA637311EA03B /* MarketScoreEngine.swift in Sources */,
+				F73C7D29749F1F0D12F87E2B /* Meeting.swift in Sources */,
+				73A789BA99CF3D3F3C080C9E /* MockProviders.swift in Sources */,
+				67133D7D18A20EF0A377BB07 /* NetworkError.swift in Sources */,
+				3F32888D80305649DE297EF7 /* NetworkSession.swift in Sources */,
+				F62F8FD6B83AA264913BBE47 /* Ordinal.swift in Sources */,
+				18FA8FAB69C9B2008A3528EB /* PersistenceController.swift in Sources */,
+				5CE89CE2F7EB38343FE24314 /* PredictionVsResultView.swift in Sources */,
+				FB89FDE00E9E80FECEEC9A77 /* Providers.swift in Sources */,
+				D80197D56AB51BD1C6997CCD /* PuntersEdgeCardMapper.swift in Sources */,
+				B2273DEBA56201FDC3CAEDF0 /* PuntersEdgeCardWire.swift in Sources */,
+				47E50126F3F2EA41A797E60C /* PuntersEdgeClient+Card.swift in Sources */,
+				175F01F2B2DEE5ADC3427403 /* PuntersEdgeClient+Form.swift in Sources */,
+				A76E66285A26E537E777DC72 /* PuntersEdgeClient+Odds.swift in Sources */,
+				79CAEAFBC123C6AC299C3AC7 /* PuntersEdgeClient.swift in Sources */,
+				C426E6D9139F864A59E61041 /* PuntersEdgeDailyLimit.swift in Sources */,
+				31D20D4740E40D27B9BC08A8 /* PuntersEdgeMapper.swift in Sources */,
+				E8B2FF9D4F23FF7D58DD7C73 /* PuntersEdgeWire.swift in Sources */,
+				D1A5A4C31EB3482A75781B54 /* RaceBucket.swift in Sources */,
+				B0B265348B277DB6A617FD00 /* RaceDetailScreen.swift in Sources */,
+				2FC39B89F01A2EAC35C90BCA /* RaceDetailView.swift in Sources */,
+				95C02BAE321C000658CB016E /* RaceDetailViewModel+History.swift in Sources */,
+				8D49F1103A98E63EEFE0988F /* RaceDetailViewModel+Summary.swift in Sources */,
+				37732ADF201C4085F5193517 /* RaceDetailViewModel.swift in Sources */,
+				F7BD51705E034325051F8AEA /* RaceHistorySettingsView.swift in Sources */,
+				B5DA2D050972C696708AAD1A /* RaceListFilter.swift in Sources */,
+				461FFBBF9CDD6F87EF38E0DC /* RaceSelectorComponents.swift in Sources */,
+				DDFCBB39C4A4095BC2963134 /* RaceSelectorView.swift in Sources */,
+				79F2EDC1B94B223BEE63449C /* RaceSelectorViewModel.swift in Sources */,
+				8AD6F10B638E2AB9E17CC1E5 /* RaceType.swift in Sources */,
+				74FB71CBB579AD68254D39F4 /* RacingCountry.swift in Sources */,
+				D3E8B562313B0E64BDFDE4D7 /* ResultSource.swift in Sources */,
+				D6961C019F843256B1F5C3B6 /* ResultsDiskCache.swift in Sources */,
+				7C7A888963916243C125AA59 /* RootView.swift in Sources */,
+				C9D660A18B28A03178E9D3B6 /* Runner.swift in Sources */,
+				F5CDF8F9254502DA3033E649 /* RunnerBadges.swift in Sources */,
+				05F44ACC2B34833754CDCD91 /* RunnerCard.swift in Sources */,
+				08E9AB98275062E9AF6593DA /* RunnerSortOrder.swift in Sources */,
+				D83ADFD23042903EC33A27F8 /* ScoreboardStats.swift in Sources */,
+				A34FD3BB17456D061FCF6445 /* ScoreboardView.swift in Sources */,
+				321B86235B1591C55E136E88 /* SettingsModel.swift in Sources */,
+				D3F09D937FAFAA4AAC01A080 /* SettingsView.swift in Sources */,
+				48DE732E22C76339015B6A53 /* SettleResultInput.swift in Sources */,
+				C6BCB94E147E044CD9185EBF /* SettleResultView.swift in Sources */,
+				013692B0A2F586529BEC7CF8 /* SetupView.swift in Sources */,
+				797CAFDB682D98BC485411F1 /* StoreLoader.swift in Sources */,
+				692BF376856ECA0B1D2BF5FA /* StoreRecoveryView.swift in Sources */,
+				CEB0EB03999C3CA8465852E6 /* Theme.swift in Sources */,
+				B22DD9EAD29BDBCB745F464A /* TipCheckerApp.swift in Sources */,
+				A866A93C537E9C6D0718D2B0 /* TipCheckerSchemaV1.swift in Sources */,
+				DF9E7D1473947A3EA2BEB79B /* TipCheckerSchemaV2.swift in Sources */,
+				9337E1F9DECB6EBA7A827D39 /* TipCheckerSchemaV3.swift in Sources */,
+				0F3D044FCA76A3577463DD22 /* TipCheckerSchemaV4.swift in Sources */,
+				360A5C1C3E802FB6DE5E1AEA /* TipFormDetailView.swift in Sources */,
+				F4D05A3F673C8072CB2ACE77 /* TipFormListView.swift in Sources */,
+				8E416DBFCA378EEFCEFAC4B7 /* TipFormListViewModel.swift in Sources */,
+				17D29D0EABDE5FBA1CE424AA /* TipFormStubRace.swift in Sources */,
+				4F627361BDD7291E15E441FF /* TipRecord+Result.swift in Sources */,
+				E6773FF36185A071DA9C494A /* TipRecord+Sync.swift in Sources */,
+				C0FF0A0C2EB8E12653B84DD0 /* TipRecord.swift in Sources */,
+				DA51732196BCC8336EC300F0 /* TipRecordSettlementService.swift in Sources */,
+				87834C592C0D1D5796F6E975 /* TippedRaceRefresher.swift in Sources */,
+				CFAB7AC1A4D00378C2740162 /* TracksSettingsView.swift in Sources */,
+				002B7AF4FE0827D751879F6F /* VenueName.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49DB1B6762EB6D17D0606D5F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24804493B1E80EA20D85EE0C /* AppEnvironmentTests.swift in Sources */,
+				A168843F947A01BF6B4B6574 /* BaseRateStoreTests.swift in Sources */,
+				138B2933411E48C389162213 /* CoffeeStoreTests.swift in Sources */,
+				BAE9C30376A19231AEA4208E /* CountriesTests.swift in Sources */,
+				9430D08F7A5A5A9BBBD792B9 /* DataEraserTests.swift in Sources */,
+				9A3ACAA9012EC3E85A6E8856 /* FailureAndDataEdgeTests.swift in Sources */,
+				3FBA57E07EA55B1F9F9E3AE8 /* FormScoringTests.swift in Sources */,
+				F3DCA05FAC2349994F359784 /* HistoryListTests.swift in Sources */,
+				55202F4D618DC7E76F625599 /* KeychainStoreTests.swift in Sources */,
+				BF60736A4DD76FDFF7ADC545 /* MarketScoreEngineTests.swift in Sources */,
+				CBF2B0E90EF8C86532A09822 /* NetworkErrorTests.swift in Sources */,
+				80E87A2BCD2376A883D9B969 /* NetworkSessionTests.swift in Sources */,
+				0BDAD8AA0BA0CFAD2DDD689F /* PlaceResultTests.swift in Sources */,
+				B2F1ACDC86F16D426D5123BF /* PuntersEdgeCardTests.swift in Sources */,
+				E584AF600AF4DCC636AAEBA3 /* PuntersEdgeClientTests.swift in Sources */,
+				7A1C138A214AA816F7791FC8 /* PuntersEdgeDailyLimitTests.swift in Sources */,
+				3053474D46B90F454B0797AE /* RaceClassifierTests.swift in Sources */,
+				A663F3787F1C47842971B462 /* RaceDetailViewModelTests.swift in Sources */,
+				8435DB93661398344CF2F2EE /* RaceSelectorViewModelTests.swift in Sources */,
+				64B039030F0289BC84A7E277 /* RunnerBadgesTests.swift in Sources */,
+				5187B4AB0C58AC73B58071BF /* RunnerSortOrderTests.swift in Sources */,
+				3B5804E9302A7B7BA2ECB803 /* ScratchedTipTests.swift in Sources */,
+				1A6FF06278FDA0ADB7067EB8 /* SettingsModelTests.swift in Sources */,
+				A3A3A5870C4C3792A0B034CD /* SettleResultInputTests.swift in Sources */,
+				9EEF4FAEE8F6725B7A306699 /* SettlementAndImportTests.swift in Sources */,
+				F3343FE4176ABB5C5E58D916 /* SourcePrecedenceTests.swift in Sources */,
+				27AADC4B73B455F6E29B8D54 /* StoreRecoveryTests.swift in Sources */,
+				A557A89748A994486D50111E /* StubURLProtocol.swift in Sources */,
+				A96FB7EBF94D0954295F40E6 /* TestData.swift in Sources */,
+				A5E5F110654524BC67E3D9ED /* TipFormListViewModelTests.swift in Sources */,
+				3699EDDF649209A875F329DF /* TipMeasurementTests.swift in Sources */,
+				17D12E390D4C6D1CD9F3A919 /* TipRecordSyncTests.swift in Sources */,
+				457BCFD79E503E1D6F7B822D /* TippedRaceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6B6E268876973BAF112E5E22 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7DF6882AFCD961043110F6C9 /* ScreenshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		70164DD0CE3759F1500A97E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5CFF9043166D99D0409AB8B /* TipCheckerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2522909693C3177829BAFE5A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4FF752997F50B1FE8A20BC13 /* TipChecker */;
+			targetProxy = E56C1890343F5AAA291BD482 /* PBXContainerItemProxy */;
+		};
+		52F1676978068E46963E510F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4FF752997F50B1FE8A20BC13 /* TipChecker */;
+			targetProxy = B69A56C837DFBF1A5C3EC013 /* PBXContainerItemProxy */;
+		};
+		83FE97D957C1038873DFB895 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4FF752997F50B1FE8A20BC13 /* TipChecker */;
+			targetProxy = F9EE11EFFBFD7964185719D8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		120A4BB0259E7F9F4836854D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = 6QTPKSJB67;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mahoney.tipchecker.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TipChecker.app/TipChecker";
+			};
+			name = Release;
+		};
+		3EE8C4B89F2C107C14E36DC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = 6QTPKSJB67;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mahoney.tipchecker.screenshots;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TipChecker;
+			};
+			name = Debug;
+		};
+		6767F59173B6E3453C04B9A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6QTPKSJB67;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		67CB21B8318BB1042C1718E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6QTPKSJB67;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6F77E5491E408C2D9BD9EBB4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = 6QTPKSJB67;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mahoney.tipchecker.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TipChecker;
+			};
+			name = Debug;
+		};
+		71A3D52DFEE0333A82EEA4A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = 6QTPKSJB67;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mahoney.tipchecker.screenshots;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TipChecker;
+			};
+			name = Release;
+		};
+		793C09D3741FC2BAC6F78ADA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 8;
+				DEVELOPMENT_TEAM = 6QTPKSJB67;
+				INFOPLIST_FILE = TipChecker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mahoney.tipchecker;
+				PRODUCT_NAME = TipChecker;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7FC9B9DDEC20FC7E1B4E6F5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = 6QTPKSJB67;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mahoney.tipchecker.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TipChecker.app/TipChecker";
+			};
+			name = Debug;
+		};
+		C9425E815D57229B801C7ADD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = 6QTPKSJB67;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mahoney.tipchecker.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TipChecker;
+			};
+			name = Release;
+		};
+		EA2C3A648B76737FF2DEAE8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 8;
+				DEVELOPMENT_TEAM = 6QTPKSJB67;
+				INFOPLIST_FILE = TipChecker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mahoney.tipchecker;
+				PRODUCT_NAME = TipChecker;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		298AEBB8BC8C440D1AED16EA /* Build configuration list for PBXNativeTarget "TipCheckerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6F77E5491E408C2D9BD9EBB4 /* Debug */,
+				C9425E815D57229B801C7ADD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4351FAF586438F4B886FB29D /* Build configuration list for PBXNativeTarget "TipCheckerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7FC9B9DDEC20FC7E1B4E6F5E /* Debug */,
+				120A4BB0259E7F9F4836854D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		53C04459DE5043842DD6F1AF /* Build configuration list for PBXNativeTarget "TipCheckerScreenshots" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3EE8C4B89F2C107C14E36DC5 /* Debug */,
+				71A3D52DFEE0333A82EEA4A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CFB4DC5115BB1D90B200A37A /* Build configuration list for PBXProject "TipChecker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6767F59173B6E3453C04B9A7 /* Debug */,
+				67CB21B8318BB1042C1718E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EF2A948B449C00E046DDEEC7 /* Build configuration list for PBXNativeTarget "TipChecker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				793C09D3741FC2BAC6F78ADA /* Debug */,
+				EA2C3A648B76737FF2DEAE8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5D7E98D846F4E8A184DF27FB /* Project object */;
+}

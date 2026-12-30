@@ -1,0 +1,1761 @@
+[
+  {
+    "race_id": "5695ad17-5a6f-5926-9f9f-0263f4c89e05",
+    "venue": "Ballarat",
+    "race_number": 1,
+    "category": "horse",
+    "country": "AU",
+    "start_time": "2026-11-02T02:30:00Z",
+    "race_name": "Race D Maiden Plate",
+    "track_condition": "SOFT (5)",
+    "market_percentage": 122.34,
+    "books_compared": 13,
+    "scratchings": [
+      {
+        "name": "Copper Breeze",
+        "number": 9,
+        "barrier": 9,
+        "scratched_at": "2026-11-01T08:11:35Z"
+      }
+    ],
+    "data_age_seconds": 818,
+    "freshest_age_seconds": 3,
+    "refresh_tier": "live",
+    "stale": true,
+    "stale_bookmakers": [
+      "bet365",
+      "palmerbet"
+    ],
+    "cached": false,
+    "cache_age_seconds": 0,
+    "runners": [
+      {
+        "name": "Copper Comet",
+        "number": 1,
+        "best_win": {
+          "price": 2.53,
+          "bookmaker": "bet365",
+          "source_url": null,
+          "last_update": "2026-11-02T00:18:41Z",
+          "age_seconds": 379,
+          "stale": true,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 27.78,
+        "barrier": 7,
+        "jockey": "Finley Dunmore",
+        "trainer": "Glen Dunmore",
+        "weight": 58.0,
+        "form": "Debut",
+        "runner_ref": "ra:sample001",
+        "horse_ref": "pe:coppercomet",
+        "best_place": {
+          "price": 1.29,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 1.54,
+          "bookmaker": "ladbrokes_au",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:55.548487Z",
+          "age_seconds": 4,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 1.31,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.22,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 2.54,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.309543Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Dancer",
+        "number": 7,
+        "best_win": {
+          "price": 3.85,
+          "bookmaker": "ladbrokes_au",
+          "last_update": "2026-11-02T00:24:55.548487Z",
+          "age_seconds": 4,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 16.67,
+        "barrier": 1,
+        "jockey": "Harper Dunmore",
+        "trainer": "Jamie Dunmore",
+        "weight": 56.0,
+        "form": "783",
+        "runner_ref": "ra:sample002",
+        "horse_ref": "pe:copperdancer",
+        "best_place": {
+          "price": 1.5,
+          "bookmaker": "unibet",
+          "last_update": "2026-11-02T00:24:54.309543Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 1.98,
+          "bookmaker": "ladbrokes_au",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:55.548487Z",
+          "age_seconds": 4,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 1.54,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.34,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 6.24,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.309543Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Echo",
+        "number": 5,
+        "best_win": {
+          "price": 4.84,
+          "bookmaker": "betright",
+          "last_update": "2026-11-02T00:24:56.854240Z",
+          "age_seconds": 3,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 12.82,
+        "suspect_win": [
+          {
+            "bookmaker": "betr_au",
+            "price": 5.5,
+            "reason": "read_behind_market",
+            "movers_best": 4.84,
+            "books_moved": 9,
+            "sources_moved": 8,
+            "moved_after_read_s": 746
+          },
+          {
+            "bookmaker": "bet365",
+            "price": 5.28,
+            "reason": "read_behind_market",
+            "movers_best": 4.62,
+            "books_moved": 6,
+            "sources_moved": 5,
+            "moved_after_read_s": 317
+          },
+          {
+            "bookmaker": "palmerbet",
+            "price": 5.5,
+            "reason": "read_behind_market",
+            "movers_best": 4.84,
+            "books_moved": 9,
+            "sources_moved": 8,
+            "moved_after_read_s": 756
+          }
+        ],
+        "barrier": 5,
+        "jockey": "Kai Dunmore",
+        "trainer": "Logan Dunmore",
+        "weight": 56.0,
+        "form": "Debut",
+        "runner_ref": "ra:sample003",
+        "horse_ref": "pe:copperecho",
+        "best_place": {
+          "price": 1.71,
+          "bookmaker": "palmerbet",
+          "last_update": "2026-11-02T00:11:22Z",
+          "age_seconds": 818,
+          "stale": true,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 2.28,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 1.68,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.43,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 5.08,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.309543Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Falcon",
+        "number": 4,
+        "best_win": {
+          "price": 9.35,
+          "bookmaker": "betr_au",
+          "last_update": "2026-11-02T00:11:31.988646Z",
+          "age_seconds": 808,
+          "stale": false,
+          "refresh_tier": "card",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 30.77,
+        "barrier": 3,
+        "jockey": "Morgan Dunmore",
+        "trainer": "Noel Dunmore",
+        "weight": 58.0,
+        "form": "60",
+        "runner_ref": "ra:sample004",
+        "horse_ref": "pe:copperfalcon",
+        "best_place": {
+          "price": 2.31,
+          "bookmaker": "betr_au",
+          "last_update": "2026-11-02T00:11:31.988646Z",
+          "age_seconds": 808,
+          "stale": false,
+          "refresh_tier": "card",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 3.66,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 2.39,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.81,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 8.32,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.309543Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Garden",
+        "number": 3,
+        "best_win": {
+          "price": 16.5,
+          "bookmaker": "betright",
+          "last_update": "2026-11-02T00:24:56.854240Z",
+          "age_seconds": 3,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 25.0,
+        "barrier": 4,
+        "jockey": "Parker Dunmore",
+        "trainer": "Quinn Dunmore",
+        "weight": 58.0,
+        "form": "00x8407559",
+        "runner_ref": "ra:sample005",
+        "horse_ref": "pe:coppergarden",
+        "best_place": {
+          "price": 3.52,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 6.24,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 3.66,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 2.53,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 16.17,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.309543Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Harbour",
+        "number": 8,
+        "best_win": {
+          "price": 16.5,
+          "bookmaker": "pointsbetau",
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 25.0,
+        "barrier": 8,
+        "jockey": "Riley Dunmore",
+        "trainer": "Sam Dunmore",
+        "weight": 56.0,
+        "form": "0",
+        "runner_ref": "ra:sample006",
+        "horse_ref": "pe:copperharbour",
+        "best_place": {
+          "price": 3.58,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 6.24,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 3.66,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 2.53,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 20.33,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.309543Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Island",
+        "number": 2,
+        "best_win": {
+          "price": 89.1,
+          "bookmaker": "betright",
+          "last_update": "2026-11-02T00:24:56.854240Z",
+          "age_seconds": 3,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 58.82,
+        "barrier": 6,
+        "jockey": "Taylor Dunmore",
+        "trainer": "Val Dunmore",
+        "weight": 58.0,
+        "form": "0",
+        "runner_ref": "ra:sample007",
+        "horse_ref": "pe:copperisland",
+        "best_place": {
+          "price": 13.75,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 30.44,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 15.76,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 9.25,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 75.42,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.309543Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Jigsaw",
+        "number": 6,
+        "best_win": {
+          "price": 89.1,
+          "bookmaker": "ladbrokes_au",
+          "last_update": "2026-11-02T00:24:55.548487Z",
+          "age_seconds": 4,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 58.82,
+        "barrier": 2,
+        "jockey": "Wren Dunmore",
+        "trainer": "Alex Elkwood",
+        "weight": 56.0,
+        "form": "00009",
+        "runner_ref": "ra:sample008",
+        "horse_ref": "pe:copperjigsaw",
+        "best_place": {
+          "price": 15.13,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 33.0,
+          "bookmaker": "sportsbet",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 15.76,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 9.25,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.759511Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 31.76,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.309543Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      }
+    ]
+  },
+  {
+    "race_id": "2aede442-2c01-58ba-b5d1-27a88e2ab912",
+    "venue": "Corowa",
+    "race_number": 1,
+    "category": "horse",
+    "country": "AU",
+    "start_time": "2026-11-02T02:35:00Z",
+    "race_name": "Race E Maiden",
+    "track_condition": "GOOD (4)",
+    "market_percentage": 124.21,
+    "books_compared": 13,
+    "scratchings": [
+      {
+        "name": "Copper Kettle",
+        "number": 5,
+        "barrier": 7,
+        "scratched_at": "2026-11-01T04:00:43Z"
+      },
+      {
+        "name": "Copper Lantern",
+        "number": 8,
+        "barrier": 3,
+        "scratched_at": "2026-11-01T05:14:44Z"
+      },
+      {
+        "name": "Copper Meadow",
+        "number": 9,
+        "barrier": 12,
+        "scratched_at": "2026-11-01T16:07:47Z"
+      },
+      {
+        "name": "Copper Nugget",
+        "number": 3,
+        "barrier": 11,
+        "scratched_at": "2026-11-01T20:33:43Z"
+      }
+    ],
+    "data_age_seconds": 1300,
+    "freshest_age_seconds": 3,
+    "refresh_tier": "live",
+    "stale": true,
+    "stale_bookmakers": [
+      "bet365",
+      "palmerbet"
+    ],
+    "cached": false,
+    "cache_age_seconds": 0,
+    "runners": [
+      {
+        "name": "Copper Orchard",
+        "number": 6,
+        "best_win": {
+          "price": 2.2,
+          "bookmaker": "unibet",
+          "last_update": "2026-11-02T00:24:54.319382Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 11.11,
+        "barrier": 5,
+        "jockey": "Bailey Elkwood",
+        "trainer": "Casey Elkwood",
+        "weight": 56.0,
+        "form": "5x556x36",
+        "runner_ref": "ra:sample009",
+        "horse_ref": "pe:copperorchard",
+        "best_place": {
+          "price": 1.25,
+          "bookmaker": "tab",
+          "last_update": "2026-11-02T00:24:54.946615Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 1.45,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 1.28,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.17,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 7.37,
+          "bookmaker": "bet365",
+          "product": "bet365",
+          "last_update": "2026-11-02T00:03:20Z",
+          "age_seconds": 1300,
+          "stale": true,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Pebble",
+        "number": 7,
+        "best_win": {
+          "price": 4.84,
+          "bookmaker": "betright",
+          "last_update": "2026-11-02T00:24:56.898514Z",
+          "age_seconds": 3,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 18.92,
+        "barrier": 4,
+        "jockey": "Drew Elkwood",
+        "trainer": "Casey Elkwood",
+        "weight": 55.0,
+        "form": "x453054x97",
+        "runner_ref": "ra:sample010",
+        "horse_ref": "pe:copperpebble",
+        "best_place": {
+          "price": 1.65,
+          "bookmaker": "pointsbetau",
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 2.28,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 1.68,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.33,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 7.37,
+          "bookmaker": "bet365",
+          "product": "bet365",
+          "last_update": "2026-11-02T00:03:20Z",
+          "age_seconds": 1300,
+          "stale": true,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Quill",
+        "number": 1,
+        "best_win": {
+          "price": 5.5,
+          "bookmaker": "palmerbet",
+          "last_update": "2026-11-02T00:15:40Z",
+          "age_seconds": 560,
+          "stale": true,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 19.05,
+        "barrier": 1,
+        "jockey": "Emery Elkwood",
+        "trainer": "Casey Elkwood",
+        "weight": 59.0,
+        "form": "244",
+        "runner_ref": "ra:sample011",
+        "horse_ref": "pe:copperquill",
+        "best_place": {
+          "price": 1.76,
+          "bookmaker": "unibet",
+          "last_update": "2026-11-02T00:24:54.319382Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 2.59,
+          "bookmaker": "ladbrokes_au",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:55.555881Z",
+          "age_seconds": 4,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 1.84,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.43,
+          "bookmaker": "sportsbet",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 15.62,
+          "bookmaker": "bet365",
+          "product": "bet365",
+          "last_update": "2026-11-02T00:03:20Z",
+          "age_seconds": 1300,
+          "stale": true,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Ribbon",
+        "number": 12,
+        "best_win": {
+          "price": 8.8,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 33.33,
+        "barrier": 6,
+        "jockey": "Finley Elkwood",
+        "trainer": "Glen Elkwood",
+        "weight": 55.0,
+        "form": "7x32499",
+        "runner_ref": "ra:sample012",
+        "horse_ref": "pe:copperribbon",
+        "best_place": {
+          "price": 2.42,
+          "bookmaker": "betdeluxe",
+          "last_update": "2026-11-02T00:24:54.689289Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 3.66,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 2.39,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.59,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 9.36,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.319382Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Saddle",
+        "number": 2,
+        "best_win": {
+          "price": 14.3,
+          "bookmaker": "ladbrokes_au",
+          "last_update": "2026-11-02T00:24:55.555881Z",
+          "age_seconds": 4,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 36.84,
+        "barrier": 2,
+        "jockey": "Harper Elkwood",
+        "trainer": "Jamie Elkwood",
+        "weight": 58.5,
+        "form": "5",
+        "runner_ref": "ra:sample013",
+        "horse_ref": "pe:coppersaddle",
+        "best_place": {
+          "price": 3.08,
+          "bookmaker": "unibet",
+          "last_update": "2026-11-02T00:24:54.319382Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 5.5,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 3.3,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 2.09,
+          "bookmaker": "tab",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:54.946615Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 42.57,
+          "bookmaker": "bet365",
+          "product": "bet365",
+          "last_update": "2026-11-02T00:03:20Z",
+          "age_seconds": 1300,
+          "stale": true,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Copper Thistle",
+        "number": 4,
+        "best_win": {
+          "price": 14.3,
+          "bookmaker": "betr_au",
+          "last_update": "2026-11-02T00:11:32.001397Z",
+          "age_seconds": 808,
+          "stale": false,
+          "refresh_tier": "card",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 30.0,
+        "barrier": 9,
+        "jockey": "Kai Elkwood",
+        "trainer": "Logan Elkwood",
+        "weight": 57.5,
+        "form": "84",
+        "runner_ref": "ra:sample014",
+        "horse_ref": "pe:copperthistle",
+        "best_place": {
+          "price": 3.17,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 5.5,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 3.3,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 2.1,
+          "bookmaker": "sportsbet",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 11.0,
+          "bookmaker": "bet365",
+          "product": "bet365",
+          "last_update": "2026-11-02T00:03:20Z",
+          "age_seconds": 1300,
+          "stale": true,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Dusty Acorn",
+        "number": 10,
+        "best_win": {
+          "price": 56.1,
+          "bookmaker": "tab",
+          "last_update": "2026-11-02T00:24:54.946615Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 64.52,
+        "barrier": 8,
+        "jockey": "Morgan Elkwood",
+        "trainer": "Noel Elkwood",
+        "weight": 55.0,
+        "form": "058x6",
+        "runner_ref": "ra:sample015",
+        "horse_ref": "pe:dustyacorn",
+        "best_place": {
+          "price": 9.9,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 19.44,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 10.26,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 6.05,
+          "bookmaker": "sportsbet",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 298.1,
+          "bookmaker": "bet365",
+          "product": "bet365",
+          "last_update": "2026-11-02T00:03:20Z",
+          "age_seconds": 1300,
+          "stale": true,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Dusty Breeze",
+        "number": 11,
+        "best_win": {
+          "price": 67.1,
+          "bookmaker": "pointsbetau",
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 79.41,
+        "barrier": 10,
+        "jockey": "Parker Elkwood",
+        "trainer": "Quinn Elkwood",
+        "weight": 55.0,
+        "form": "43670",
+        "runner_ref": "ra:sample016",
+        "horse_ref": "pe:dustybreeze",
+        "best_place": {
+          "price": 10.73,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 23.1,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 12.1,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.771242Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 6.88,
+          "bookmaker": "sportsbet",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:33Z",
+          "age_seconds": 27,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 37.08,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.319382Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      }
+    ]
+  },
+  {
+    "race_id": "a7026951-f264-50eb-91b2-3a9da9de4bc6",
+    "venue": "Ballarat",
+    "race_number": 2,
+    "category": "horse",
+    "country": "AU",
+    "start_time": "2026-11-02T03:00:00Z",
+    "race_name": "Race F Maiden Plate",
+    "track_condition": "SOFT (5)",
+    "market_percentage": 120.05,
+    "books_compared": 13,
+    "scratchings": [
+      {
+        "name": "Dusty Comet",
+        "number": 3,
+        "barrier": 9,
+        "scratched_at": "2026-10-31T22:23:38Z"
+      },
+      {
+        "name": "Dusty Dancer",
+        "number": 5,
+        "barrier": 8,
+        "scratched_at": "2026-10-29T23:50:43Z"
+      },
+      {
+        "name": "Dusty Echo",
+        "number": 7,
+        "barrier": 6,
+        "scratched_at": "2026-11-01T21:16:36Z"
+      }
+    ],
+    "data_age_seconds": 773,
+    "freshest_age_seconds": 3,
+    "refresh_tier": "live",
+    "stale": false,
+    "stale_bookmakers": [],
+    "cached": false,
+    "cache_age_seconds": 0,
+    "runners": [
+      {
+        "name": "Dusty Falcon",
+        "number": 1,
+        "best_win": {
+          "price": 1.71,
+          "bookmaker": "betright",
+          "last_update": "2026-11-02T00:24:56.859889Z",
+          "age_seconds": 3,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 19.23,
+        "barrier": 4,
+        "jockey": "Riley Elkwood",
+        "trainer": "Sam Elkwood",
+        "weight": 59.5,
+        "form": "2",
+        "runner_ref": "ra:sample017",
+        "horse_ref": "pe:dustyfalcon",
+        "best_place": {
+          "price": 1.25,
+          "bookmaker": "tab",
+          "last_update": "2026-11-02T00:24:54.979549Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 1.29,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 1.19,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.12,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 2.08,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.337552Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Dusty Garden",
+        "number": 4,
+        "best_win": {
+          "price": 5.28,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:35Z",
+          "age_seconds": 25,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 20.0,
+        "barrier": 2,
+        "jockey": "Taylor Elkwood",
+        "trainer": "Val Elkwood",
+        "weight": 58.0,
+        "form": "Debut",
+        "runner_ref": "ra:sample018",
+        "horse_ref": "pe:dustygarden",
+        "best_place": {
+          "price": 2.2,
+          "bookmaker": "betr_au",
+          "last_update": "2026-11-02T00:12:06.224772Z",
+          "age_seconds": 773,
+          "stale": false,
+          "refresh_tier": "card",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 2.42,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 1.76,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.24,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 7.28,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.337552Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Dusty Harbour",
+        "number": 9,
+        "best_win": {
+          "price": 5.28,
+          "bookmaker": "betright",
+          "last_update": "2026-11-02T00:24:56.859889Z",
+          "age_seconds": 3,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 20.0,
+        "barrier": 3,
+        "jockey": "Finley Dunmore",
+        "trainer": "Wren Elkwood",
+        "weight": 56.0,
+        "form": "Debut",
+        "runner_ref": "ra:sample019",
+        "horse_ref": "pe:dustyharbour",
+        "best_place": {
+          "price": 2.2,
+          "bookmaker": "betdeluxe",
+          "last_update": "2026-11-02T00:24:54.722193Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 2.42,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 1.76,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.24,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 5.43,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.337552Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Dusty Island",
+        "number": 6,
+        "best_win": {
+          "price": 16.5,
+          "bookmaker": "pointsbetau",
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 25.0,
+        "barrier": 7,
+        "jockey": "Alex Fernly",
+        "trainer": "Bailey Fernly",
+        "weight": 56.0,
+        "form": "78x7",
+        "runner_ref": "ra:sample020",
+        "horse_ref": "pe:dustyisland",
+        "best_place": {
+          "price": 5.23,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:35Z",
+          "age_seconds": 25,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 6.24,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 3.66,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.65,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 9.24,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.337552Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Dusty Jigsaw",
+        "number": 2,
+        "best_win": {
+          "price": 23.1,
+          "bookmaker": "betright",
+          "last_update": "2026-11-02T00:24:56.859889Z",
+          "age_seconds": 3,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 31.25,
+        "barrier": 5,
+        "jockey": "Kai Dunmore",
+        "trainer": "Casey Fernly",
+        "weight": 59.5,
+        "form": "00x75",
+        "runner_ref": "ra:sample021",
+        "horse_ref": "pe:dustyjigsaw",
+        "best_place": {
+          "price": 6.88,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:35Z",
+          "age_seconds": 25,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 7.7,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 4.4,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 1.87,
+          "bookmaker": "sportsbet",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:35Z",
+          "age_seconds": 25,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 14.32,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.337552Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      },
+      {
+        "name": "Dusty Kettle",
+        "number": 8,
+        "best_win": {
+          "price": 45.1,
+          "bookmaker": "tab",
+          "last_update": "2026-11-02T00:24:54.979549Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "books_quoting": 13,
+        "books_quoting_win": 13,
+        "books_quoting_place": 13,
+        "price_spread_pct": 57.69,
+        "barrier": 1,
+        "jockey": "Drew Fernly",
+        "trainer": "Emery Fernly",
+        "weight": 56.0,
+        "form": "Debut",
+        "runner_ref": "ra:sample022",
+        "horse_ref": "pe:dustykettle",
+        "best_place": {
+          "price": 14.85,
+          "bookmaker": "sportsbet",
+          "last_update": "2026-11-02T00:24:35Z",
+          "age_seconds": 25,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top2": {
+          "price": 15.76,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top3": {
+          "price": 8.44,
+          "bookmaker": "pointsbetau",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:02.820357Z",
+          "age_seconds": 57,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_top4": {
+          "price": 3.96,
+          "bookmaker": "sportsbet",
+          "books_quoting": 5,
+          "last_update": "2026-11-02T00:24:35Z",
+          "age_seconds": 25,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        },
+        "best_tote": {
+          "price": 16.75,
+          "bookmaker": "unibet",
+          "product": "WT5",
+          "last_update": "2026-11-02T00:24:54.337552Z",
+          "age_seconds": 5,
+          "stale": false,
+          "refresh_tier": "live",
+          "age_basis": "poll"
+        }
+      }
+    ]
+  }
+]
