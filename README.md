@@ -14,7 +14,7 @@ TipChecker is a free iPhone and iPad app for checking a friend's horse-racing ti
 TipChecker gets races, odds, form and results from PuntersEdge. You need your own free key. It takes about two minutes, and you don't need a card.
 
 1. Go to [puntersedge.online/api/pricing](https://puntersedge.online/api/pricing) and choose **Get free API key**. You need to be 18 or over.
-2. Enter your email, tick that you accept their terms, and tap **Get free API key**.
+2. Choose the **Free** plan, not the Plus trial, which needs a card. Enter your email, tick that you accept their terms, and tap **Get free API key**. You can skip the other questions.
 3. Open the email from PuntersEdge and tap the verification link. They'll then email you your key.
 4. Copy the key from that email.
 5. Come back to TipChecker and paste it in.

@@ -62,7 +62,7 @@ struct SetupView: View {
             .alert("Couldn't save the key", isPresented: $model.showSaveFailedAlert) {
                 Button("OK", role: .cancel) {}
             } message: {
-                Text("Try again. If it keeps failing, restart your iPhone.")
+                Text("Try again. If it keeps failing, restart your device.")
             }
         }
         .interactiveDismissDisabled()

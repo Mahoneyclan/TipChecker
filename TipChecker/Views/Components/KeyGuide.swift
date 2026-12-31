@@ -7,14 +7,14 @@
 import SwiftUI
 
 /// The steps, collapsed until tapped, with links to PuntersEdge's own pages.
-/// Wording checked against PuntersEdge's site on 2026-12-26.
+/// Wording checked against PuntersEdge's public pages on 2026-12-31.
 struct KeyGuide: View {
     private static let signUpURL = URL(string: "https://puntersedge.online/api/pricing")
     private static let consoleURL = URL(string: "https://puntersedge.online/api/console")
 
     private static let steps = [
         "Open PuntersEdge's sign-up page with the link below and choose Get free API key. You need to be 18 or over.",
-        "Enter your email, tick that you accept their terms, and tap Get free API key.",
+        "Choose the Free plan, not the Plus trial, which needs a card. Enter your email, tick that you accept their terms, and tap Get free API key. You can skip the other questions.",
         "Open the email from PuntersEdge and tap the verification link. They'll then email you your key.",
         "Copy the key from that email.",
         "Come back to TipChecker and paste it in.",

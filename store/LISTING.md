@@ -2,7 +2,7 @@
 
 The single source of truth for this app's public text. App Store Connect is pasted from here; edit here first.
 
-**Status (26 Dec 2026):** being prepared. Nothing uploaded or submitted for the App Store yet.
+**Status (31 Dec 2026):** version 1.0 (8) is uploaded and attached in App Store Connect. Not submitted for review yet.
 
 ## Store record
 

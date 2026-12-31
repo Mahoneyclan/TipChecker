@@ -5,9 +5,10 @@ import AppKit
 // Coordinates are authored top-left origin on a 1024 canvas.
 
 let size = 1024
+// No alpha channel: Apple asks for app icons without transparency.
 let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: size, pixelsHigh: size,
-                           bitsPerSample: 8, samplesPerPixel: 4, hasAlpha: true, isPlanar: false,
-                           colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0)!
+                           bitsPerSample: 8, samplesPerPixel: 3, hasAlpha: false, isPlanar: false,
+                           colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 32)!
 NSGraphicsContext.current = NSGraphicsContext(bitmapImageRep: rep)
 let ctx = NSGraphicsContext.current!.cgContext
 ctx.translateBy(x: 0, y: CGFloat(size))

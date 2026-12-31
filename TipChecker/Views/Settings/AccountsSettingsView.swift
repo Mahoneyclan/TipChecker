@@ -36,7 +36,7 @@ struct AccountsSettingsView: View {
         .alert("Couldn't save the key", isPresented: $model.showSaveFailedAlert) {
             Button("OK", role: .cancel) {}
         } message: {
-            Text("Some details may not have been saved. Try again. If it keeps failing, restart your iPhone.")
+            Text("Some details may not have been saved. Try again. If it keeps failing, restart your device.")
         }
     }
 
